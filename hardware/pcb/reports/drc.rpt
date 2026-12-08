@@ -1,0 +1,21 @@
+** Drc report for CureBox100.kicad_pcb **
+** Created on 2026-12-06T14:19:11 **
+** Report includes: Errors, Warnings, Exclusions **
+
+** Found 1 DRC violations **
+[lib_footprint_issues]: The current configuration does not include the footprint library 'CureBox'
+    Local override; warning
+    @(60.0000 mm, 22.0000 mm): Footprint U1
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

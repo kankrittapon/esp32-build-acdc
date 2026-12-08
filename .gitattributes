@@ -1,0 +1,13 @@
+# Normalize text files to LF in the repository
+* text=auto eol=lf
+
+# Keep binary deliverables byte-for-byte
+*.bin binary
+*.pdf binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.zip binary
+*.gbr binary
+*.drl binary

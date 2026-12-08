@@ -1,0 +1,62 @@
+﻿ref,value,footprint,x_mm,y_mm,rotation_deg,side
+BZ1,5V buzzer,Buzzer_12x9.5RM7.6,78.0,16.0,0.0,F.Cu
+C1,470uF 25V,CP_Radial_D10.0mm_P5.00mm,84.0,93.5,0.0,F.Cu
+C2,470uF 10V,CP_Radial_D10.0mm_P5.00mm,98.0,93.5,0.0,F.Cu
+C3,100nF,C_Disc_D5.0mm_W2.5mm_P5.00mm,110.0,93.5,0.0,F.Cu
+C4,100nF,C_Disc_D5.0mm_W2.5mm_P5.00mm,104.0,82.0,0.0,F.Cu
+C5,100nF,C_Disc_D5.0mm_W2.5mm_P5.00mm,104.0,76.0,0.0,F.Cu
+C6,470uF 10V,CP_Radial_D10.0mm_P5.00mm,30.0,43.0,0.0,F.Cu
+C7,100nF,C_Disc_D5.0mm_W2.5mm_P5.00mm,104.0,70.0,0.0,F.Cu
+D1,SS34,D_DO-41_SOD81_P10.16mm_Horizontal,42.0,92.0,0.0,F.Cu
+D2,1N5819 FAN,D_DO-41_SOD81_P10.16mm_Horizontal,10.0,9.0,0.0,F.Cu
+D3,1N5819 VENT,D_DO-41_SOD81_P10.16mm_Horizontal,104.0,7.0,0.0,F.Cu
+D5,1N4148 BUZ,D_DO-35_SOD27_P7.62mm_Horizontal,88.0,8.0,0.0,F.Cu
+F1,3A PTC,Fuse_Bourns_MF-RG300,30.0,92.0,0.0,F.Cu
+H1,M3,MountingHole_3.2mm_M3,5.0,95.0,0.0,F.Cu
+H2,M3,MountingHole_3.2mm_M3,135.0,95.0,0.0,F.Cu
+H3,M3,MountingHole_3.2mm_M3,5.0,5.0,0.0,F.Cu
+H4,M3,MountingHole_3.2mm_M3,135.0,5.0,0.0,F.Cu
+J1,12V IN,TerminalBlock_CUI_TB007-508-02_1x02_P5.08mm_Horizontal,18.0,92.0,180.0,F.Cu
+J2,SSR,JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical,36.0,4.5,0.0,F.Cu
+J3,FAN,JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical,24.0,4.5,0.0,F.Cu
+J4,VENT,JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical,48.0,4.5,0.0,F.Cu
+J5,SERVO,JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical,7.0,45.0,-90.0,F.Cu
+J6,OLED,JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical,130.0,56.0,-90.0,F.Cu
+J7,ENCODER,JST_XH_B5B-XH-A_1x05_P2.50mm_Vertical,130.0,72.5,-90.0,F.Cu
+J8,SHT31,JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical,130.0,42.0,-90.0,F.Cu
+J9,DS1 CHAMBER,JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical,130.0,84.0,-90.0,F.Cu
+J10,DS2 LIMIT,JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical,7.0,67.0,-90.0,F.Cu
+J11,DS3 AMBIENT,JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical,7.0,56.0,-90.0,F.Cu
+J12,DOOR,JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical,7.0,76.0,-90.0,F.Cu
+J14,I2C AUX,JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical,130.0,28.0,-90.0,F.Cu
+LED1,PWR,LED_D3.0mm,122.0,16.0,0.0,F.Cu
+Q1,PN2222A SSR,TO-92_Inline,30.0,26.0,0.0,F.Cu
+Q2,IRLZ44N FAN,TO-220-3_Vertical,14.0,26.0,0.0,F.Cu
+Q3,IRLZ44N VENT,TO-220-3_Vertical,116.0,26.0,0.0,F.Cu
+Q4,PN2222A BUZ,TO-92_Inline,100.0,26.0,0.0,F.Cu
+R1,1k,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,26.0,19.0,0.0,F.Cu
+R2,10k,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,26.0,13.5,0.0,F.Cu
+R3,220R,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,8.0,19.0,0.0,F.Cu
+R4,100k,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,8.0,13.5,0.0,F.Cu
+R5,220R,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,112.0,19.0,0.0,F.Cu
+R6,100k,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,112.0,13.5,0.0,F.Cu
+R7,1k,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,96.0,19.0,0.0,F.Cu
+R8,10k,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,96.0,13.5,0.0,F.Cu
+R9,4.7k,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,114.0,82.0,0.0,F.Cu
+R10,4.7k,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,22.0,65.0,0.0,F.Cu
+R11,4.7k,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,22.0,54.0,0.0,F.Cu
+R12,4.7k,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,112.0,54.0,0.0,F.Cu
+R13,4.7k,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,112.0,50.0,0.0,F.Cu
+R14,10k,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,112.0,70.0,0.0,F.Cu
+R15,10k,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,112.0,66.0,0.0,F.Cu
+R16,10k,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,112.0,62.0,0.0,F.Cu
+R17,10k,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,22.0,74.0,0.0,F.Cu
+R18,1k,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,122.0,11.0,0.0,F.Cu
+TVS1,P6KE16A,D_DO-15_P10.16mm_Horizontal,56.0,92.0,0.0,F.Cu
+TP1,+12V,TestPoint_Pad_D2.0mm,76.0,2.0,0.0,F.Cu
+TP2,+5V,TestPoint_Pad_D2.0mm,81.0,2.0,0.0,F.Cu
+TP3,+3V3,TestPoint_Pad_D2.0mm,86.0,2.0,0.0,F.Cu
+TP4,GND,TestPoint_Pad_D2.0mm,91.0,2.0,0.0,F.Cu
+TP5,SSR_N,TestPoint_Pad_D2.0mm,96.0,2.0,0.0,F.Cu
+U1,ESP32_DevKit_V1_30pin,ESP32_DevKit_V1_30pin,60.0,78.0,0.0,F.Cu
+U2,MP1584 5V,PinHeader_1x04_P2.54mm_Vertical,70.0,94.0,0.0,F.Cu

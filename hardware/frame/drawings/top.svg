@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800mm" height="850mm" viewBox="0 0 800 850" font-family="Tahoma, 'Leelawadee UI', sans-serif">
+  <defs>
+    <marker id="ar3" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto-start-reverse">
+      <path d="M0,0 L8,4 L0,8 z" fill="#111"/>
+    </marker>
+    <marker id="arg3" markerWidth="9" markerHeight="9" refX="4.5" refY="4.5" orient="auto-start-reverse">
+      <path d="M0,0 L9,4.5 L0,9 z" fill="#0a8"/>
+    </marker>
+    <pattern id="xps3" width="8" height="8" patternUnits="userSpaceOnUse">
+      <rect width="8" height="8" fill="#eef6fb"/>
+      <path d="M0,8 L8,0" stroke="#9cc3d8" stroke-width="0.5"/>
+    </pattern>
+    <pattern id="ply3" width="6" height="6" patternUnits="userSpaceOnUse">
+      <rect width="6" height="6" fill="#f6ead8"/>
+      <path d="M0,3 L6,3" stroke="#c9a97a" stroke-width="0.4"/>
+    </pattern>
+    <style>
+      .outline{fill:none;stroke:#111;stroke-width:1.4}
+      .frame{fill:none;stroke:#666;stroke-width:0.7;stroke-dasharray:6 4}
+      .dim{stroke:#0b6;stroke-width:0.35;fill:none;marker-start:url(#ar3);marker-end:url(#ar3)}
+      .ext{stroke:#0b6;stroke-width:0.3;fill:none}
+      .dimtxt{fill:#067a45;font-size:9px;text-anchor:middle}
+      .lab{fill:#111;font-size:8px}
+      .center{stroke:#c33;stroke-width:0.35;stroke-dasharray:10 3 2 3}
+      .air{stroke:#0a8;stroke-width:1.2;fill:none;marker-end:url(#arg3)}
+      .hot{fill:#ffd6d6;stroke:#b00;stroke-width:1}
+    </style>
+  </defs>
+  <rect width="800" height="850" fill="#fff"/>
+
+  <!-- ===== top view, front at bottom ===== -->
+  <!-- plywood outer -->
+  <rect x="90" y="140" width="549" height="549" fill="url(#ply3)" stroke="#111" stroke-width="1.3"/>
+  <!-- XPS ring -->
+  <rect x="102" y="152" width="525" height="525" fill="url(#xps3)" stroke="#6a9" stroke-width="0.6"/>
+  <!-- inner liner / cavity -->
+  <rect x="147" y="197" width="435" height="435" fill="#fbfbfb" stroke="#111" stroke-width="1.0"/>
+  <!-- 2020 frame dashed -->
+  <rect x="102" y="152" width="525" height="525" fill="none" class="frame"/>
+  <!-- plenum -->
+  <rect x="147" y="197" width="435" height="60" fill="#f0f0f0" stroke="#111" stroke-width="0.8"/>
+  <line x1="147" y1="257" x2="582" y2="257" stroke="#111" stroke-width="2"/>
+  <g fill="#fff" stroke="#111" stroke-width="0.4">
+    <circle cx="160" cy="257" r="2"/><circle cx="180" cy="257" r="2"/><circle cx="200" cy="257" r="2"/>
+    <circle cx="220" cy="257" r="2"/><circle cx="240" cy="257" r="2"/><circle cx="260" cy="257" r="2"/>
+    <circle cx="280" cy="257" r="2"/><circle cx="300" cy="257" r="2"/><circle cx="320" cy="257" r="2"/>
+    <circle cx="340" cy="257" r="2"/><circle cx="360" cy="257" r="2"/><circle cx="380" cy="257" r="2"/>
+    <circle cx="400" cy="257" r="2"/><circle cx="420" cy="257" r="2"/><circle cx="440" cy="257" r="2"/>
+    <circle cx="460" cy="257" r="2"/><circle cx="480" cy="257" r="2"/><circle cx="500" cy="257" r="2"/>
+    <circle cx="520" cy="257" r="2"/><circle cx="540" cy="257" r="2"/><circle cx="560" cy="257" r="2"/>
+  </g>
+  <!-- heater -->
+  <rect x="310" y="210" width="120" height="26" class="hot"/>
+  <text x="370" y="205" class="lab" text-anchor="middle">PTC 300 W</text>
+  <!-- fan -->
+  <circle cx="370" cy="235" r="22" fill="#fff" stroke="#111" stroke-width="0.8"/>
+  <g stroke="#111" stroke-width="1">
+    <path d="M370,235 L352,220"/><path d="M370,235 L388,220"/><path d="M370,235 L352,250"/><path d="M370,235 L388,250"/>
+  </g>
+  <circle cx="370" cy="235" r="3" fill="#333"/>
+  <text x="370" y="278" class="lab" text-anchor="middle">พัดลม 120 + plenum 60</text>
+
+  <!-- usable chamber + shelf rack -->
+  <rect x="160" y="270" width="410" height="350" fill="none" stroke="#999" stroke-width="0.5" stroke-dasharray="5 3"/>
+  <text x="365" y="290" class="lab" text-anchor="middle" fill="#777">พื้นที่ใช้งาน 435 × 375 × 585</text>
+  <!-- shelf rack 400×350 -->
+  <rect x="170" y="285" width="400" height="330" fill="none" stroke="#b07" stroke-width="0.6" stroke-dasharray="2 3"/>
+  <text x="370" y="600" class="lab" text-anchor="middle" fill="#b07">ชั้นวาง 2 ชั้น 400 × 350 + ถาด 390 × 340 (ถอดได้)</text>
+
+  <!-- door outside front -->
+  <rect x="117" y="689" width="495" height="38" fill="#fbfbfb" stroke="#111" stroke-width="1.1"/>
+  <rect x="127" y="689" width="475" height="7" fill="#b66" opacity="0.6"/>
+  <text x="364" y="716" class="lab" text-anchor="middle">ประตู 495 × 37.5 (ด้านหน้า)</text>
+
+  <!-- opening dashed -->
+  <rect x="147" y="631" width="435" height="6" fill="none" stroke="#245a8d" stroke-width="0.8" stroke-dasharray="4 2"/>
+
+  <!-- vents -->
+  <circle cx="90" cy="590" r="25" fill="#fff" stroke="#111" stroke-width="1"/>
+  <text x="55" y="640" class="lab">inlet Ø50</text>
+  <circle cx="639" cy="175" r="25" fill="#fff" stroke="#111" stroke-width="1"/>
+  <text x="610" y="145" class="lab" text-anchor="middle">outlet Ø50 + fan 60</text>
+
+  <!-- electronics box behind -->
+  <rect x="214" y="20" width="300" height="120" fill="#f2f2f2" stroke="#111" stroke-width="1.1"/>
+  <text x="364" y="45" class="lab" text-anchor="middle">กล่องไฟ 300 × 120 (ด้านหลัง)</text>
+  <text x="364" y="58" class="lab" text-anchor="middle">เมนส์ + SSR + PSU + PCB</text>
+  <circle cx="240" cy="125" r="5" fill="#fff" stroke="#111"/>
+  <circle cx="270" cy="125" r="5" fill="#fff" stroke="#111"/>
+
+  <!-- airflow arrows -->
+  <path d="M300,330 L300,245 L340,245" class="air"/>
+  <path d="M340,240 Q450,240 450,300" class="air"/>
+  <path d="M450,330 L450,600 Q450,615 400,615" class="air"/>
+  <text x="310" y="330" class="lab" fill="#0a8">air up</text>
+
+  <!-- centerlines -->
+  <line x1="364.5" y1="10" x2="364.5" y2="740" class="center"/>
+  <line x1="75" y1="414.5" x2="660" y2="414.5" class="center"/>
+
+  <!-- dimensions -->
+  <!-- overall width -->
+  <line x1="90" y1="750" x2="90" y2="768" class="ext"/>
+  <line x1="639" y1="750" x2="639" y2="768" class="ext"/>
+  <line x1="90" y1="760" x2="639" y2="760" class="dim"/>
+  <text x="364.5" y="776" class="dimtxt">549</text>
+
+  <!-- overall depth -->
+  <line x1="655" y1="140" x2="672" y2="140" class="ext"/>
+  <line x1="655" y1="689" x2="672" y2="689" class="ext"/>
+  <line x1="666" y1="140" x2="666" y2="689" class="dim"/>
+  <text x="682" y="414" class="dimtxt" transform="rotate(-90 682 414)">549</text>
+
+  <!-- cavity width -->
+  <line x1="147" y1="665" x2="147" y2="676" class="ext"/>
+  <line x1="582" y1="665" x2="582" y2="676" class="ext"/>
+  <line x1="147" y1="671" x2="582" y2="671" class="dim"/>
+  <text x="364.5" y="684" class="dimtxt">435 (ภายใน)</text>
+
+  <!-- plenum depth -->
+  <line x1="120" y1="197" x2="108" y2="197" class="ext"/>
+  <line x1="120" y1="257" x2="108" y2="257" class="ext"/>
+  <line x1="114" y1="197" x2="114" y2="257" class="dim"/>
+  <text x="98" y="230" class="dimtxt" transform="rotate(-90 98 230)">60</text>
+
+  <!-- box dims -->
+  <line x1="214" y1="10" x2="214" y2="2" class="ext"/>
+  <line x1="514" y1="10" x2="514" y2="2" class="ext"/>
+  <line x1="214" y1="6" x2="514" y2="6" class="dim"/>
+  <text x="364" y="0" class="dimtxt">300</text>
+  <line x1="520" y1="20" x2="532" y2="20" class="ext"/>
+  <line x1="520" y1="140" x2="532" y2="140" class="ext"/>
+  <line x1="527" y1="20" x2="527" y2="140" class="dim"/>
+  <text x="540" y="84" class="dimtxt" transform="rotate(-90 540 84)">120</text>
+
+  <!-- labels -->
+  <g class="lab">
+    <line x1="249" y1="197" x2="230" y2="170" stroke="#111" stroke-width="0.4"/>
+    <text x="150" y="165">XPS 25 + อลูมิเนียม 0.3</text>
+    <line x1="102" y1="450" x2="70" y2="450" stroke="#111" stroke-width="0.4"/>
+    <text x="68" y="446" text-anchor="end">2020 frame</text>
+    <text x="68" y="456" text-anchor="end">525 × 525</text>
+  </g>
+
+  <!-- title block -->
+  <g>
+    <rect x="30" y="790" width="740" height="45" fill="none" stroke="#111" stroke-width="0.8"/>
+    <line x1="30" y1="805" x2="770" y2="805" stroke="#111" stroke-width="0.5"/>
+    <line x1="360" y1="805" x2="360" y2="835" stroke="#111" stroke-width="0.5"/>
+    <line x1="630" y1="805" x2="630" y2="835" stroke="#111" stroke-width="0.5"/>
+    <text x="36" y="801" font-size="10" font-weight="bold">CureBox 100 — TOP PLAN</text>
+    <text x="36" y="821" font-size="8">แสดง plenum ด้านหลัง, ฮีตเตอร์, พัดลม, ช่องระบาย, กล่องไฟ</text>
+    <text x="366" y="821" font-size="8">สเกล 1:1 • หน่วย มม. • ธ.ค. 2569</text>
+    <text x="636" y="821" font-size="8">SHEET 3/9 • PLAN</text>
+    <text x="36" y="831" font-size="7" fill="#555">ไฟล์: hardware/frame/drawings/top.svg</text>
+  </g>
+</svg>

@@ -1,0 +1,67 @@
+category,id,item,spec,qty,unit,price_low_thb,price_high_thb,tier,source,notes
+โครง,F01,Aluminium extrusion 2020,20x20 มม. ตัดตามยาว,7,m,120,170,core,Shopee/Lazada/ร้านอลูมิเนียม,โครงหลัก 6.42 ม.; ชั้นวางเพิ่ม 4.12 ม. → รวม 10.54 ม. สั่ง 11 ม.
+โครง,F02,Corner cube 3-way,สำหรับ 2020,8,ตัว,30,50,core,Shopee,พร้อมสกรู
+โครง,F03,สกรู M5x10 + T-nut,M5 button head + T-nut,40,ชุด,4,6,core,Shopee,ยึด frame
+โครง,F04,สกรูไม้ M4x20,สแตนเลส/ชุบสังกะสี,60,ตัว,1.5,3,core,Thai Watsadu,ยึด plywood
+โครง,F05,สกรู M6x30 + washer + T-nut,สำหรับยึด frame กับฐาน,10,ชุด,5,7,core,Shopee,ฐาน P08
+โครง,P01,ไม้อัด marine 12 มม.,1220x2440,1,แผ่น,450,650,core,Thai Watsadu/HomePro,ตัดได้ P01-P07 ตาม nesting
+โครง,P02,ไม้อัด marine 18 มม.,600x600,1,แผ่น,200,300,core,ร้านไม้,ฐาน
+โครง,X01,XPS 25 มม.,600x1200,3,แผ่น,180,300,core,Thai Watsadu/ร้านฉนวน,หรือ PIR/glass wool
+โครง,A01,อลูมิเนียมแผ่น 0.5 มม.,1x2 ม.,2,แผ่น,600,900,core,ร้านอลูมิเนียม,liner + ประตู
+โครง,A02,อลูมิเนียมแผ่น 0.8 มม.,1x2 ม.,1,แผ่น,700,1000,core,ร้านอลูมิเนียม,plenum/drip tray
+โครง,A03,อลูมิเนียมแผ่น 2 มม.,50x600,1,แผ่น,100,200,core,ร้านอลูมิเนียม,backing hinge
+โครง,A04,เทปอะลูมิเนียมฟอยล์,50 มม. x 25 ม.,2,ม้วน,120,220,core,Thai Watsadu,ทนร้อน
+โครง,A05,ซิลิโคนทนร้อน,300 มล. ทน 200°C,2,หลอด,180,280,core,HomePro,สีดำ/แดง
+โครง,A06,Epoxy 2K,ชุด A+B 1 กก.,1,ชุด,500,800,core,HomePro,เคลือบไม้
+โครง,H01,บานพับ inox 3 นิ้ว,สแตนเลส,3,ตัว,60,120,core,Thai Watsadu,ประตู
+โครง,H02,Toggle latch,ปรับแรงกดได้,1,ตัว,120,250,core,Shopee,ประตู
+โครง,H03,มือจับประตู,ฉนวน/สแตนเลส,1,ตัว,60,150,core,Thai Watsadu
+โครง,H04,Gasket ซิลิโคน,10x3 มม. ยาว 3 ม.,1,เส้น,180,300,core,Shopee,ทน 200°C
+โครง,H05,ล้อ 50 มม.,มีเบรก 2 ตัว,4,ตัว,40,90,core,Thai Watsadu,ฐาน
+โครง,H06,กระจก tempered 6 มม.,300x400,1,แผ่น,250,450,core,ร้านกระจก,ขอบเจียร
+โครง,H07,Frame inox รอบกระจก,ทำตามขนาด,1,ชุด,150,350,core,ร้านกระจก/ช่าง,ยึดด้วย silicone
+โครง,H08,Rivet 4x8,อลูมิเนียม,100,ตัว,0.5,1.5,core,Shopee,liner/plenum
+โครง,H09,Cable gland PG7/PG9/PG11,พลาสติก/โลหะ,6,ตัว,20,50,core,Shopee,กล่องไฟ + กล่องควบคุม
+โครง,H10,ตะแกรง+filter ช่องลม,50 มม.,2,ชุด,30,80,core,Shopee,กันแมลง/ฝุ่น
+ไฟฟ้า,E01,PTC heater 300 W,220 V พร้อม fin,1,ตัว,250,450,core,Shopee/Lazada,300W
+ไฟฟ้า,E02,พัดลม 120 มม. 12 V,0.3 A,1,ตัว,150,300,core,Shopee, circulation
+ไฟฟ้า,E03,พัดลม 60 มม. 12 V,0.1 A,1,ตัว,80,180,core,Shopee,vent
+ไฟฟ้า,E04,SSR 25 A,3-32 VDC zero-cross,1,ตัว,250,500,core,Shopee/Electronics,เลือกของมีแบรนด์
+ไฟฟ้า,E05,Heatsink SSR + thermal paste,อลูมิเนียม,1,ชุด,80,180,core,Shopee,ทา SSR
+ไฟฟ้า,E06,Thermal fuse 77°C,10 A 250 V,3,ตัว,20,50,core,Shopee,ถาวร
+ไฟฟ้า,E07,Bimetal thermostat 70°C,NC 10 A,1,ตัว,100,220,core,Shopee,auto reset
+ไฟฟ้า,E08,Power supply 12 V,5 A 60 W,1,ตัว,250,450,core,Shopee/Lazada,ในกล่องโลหะ
+ไฟฟ้า,E09,IEC inlet + switch + fuse,10 A,1,ชุด,180,350,core,Shopee,มี fuse holder
+ไฟฟ้า,E10,ฟิวส์ 3.15 A,5x20 slow-blow,5,ตัว,5,15,core,Shopee
+ไฟฟ้า,E11,Terminal block + DIN rail,สายเมนส์,1,ชุด,150,300,core,HomePro/Shopee
+ไฟฟ้า,E12,Earth stud + สายดิน + หางปลา,M4 + 1.5 mm²,1,ชุด,150,300,core,HomePro
+ไฟฟ้า,E13,กล่องโลหะ 300x220x120,พาร์ทิชันภายใน,1,ใบ,300,550,core,Shopee/ร้านกล่องไฟ
+ไฟฟ้า,E14,RCD 30 mA,16 A 2P,1,ตัว,300,550,core,HomePro/Thai Watsadu,ที่ปลั๊ก/เบรกเกอร์
+ไฟฟ้า,E15,สายไฟ 1.5 mm²,90-105°C,5,m,25,45,core,HomePro,สี L/N/E
+ไฟฟ้า,E16,Heat shrink + zip tie + ปลอก,ชุด,1,ชุด,100,250,core,Shopee
+ไฟฟ้า,E17,กล่อง SELV ABS,200x120x75,1,ใบ,150,250,core,Shopee,controller/WiFi
+เซ็นเซอร์,S01,DS18B20 waterproof,3 m สาย,3,ตัว,50,90,core,Shopee,3 bus
+เซ็นเซอร์,S02,SHT31 module,I2C 0x44,1,ตัว,250,450,core,Shopee,RH
+เซ็นเซอร์,S03,OLED 0.96 นิ้ว,I2C SSD1306,1,ตัว,120,220,core,Shopee
+เซ็นเซอร์,S04,Rotary encoder,มี push switch,1,ตัว,40,90,core,Shopee
+เซ็นเซอร์,S05,Buzzer active 5 V,12 มม.,1,ตัว,15,40,core,Shopee
+ควบคุม,C01,ESP32 DevKit V1,30-pin CP2102,1,ตัว,250,400,core,Cybertice/Shopee
+ควบคุม,C02,PCB 140x100,2-layer THT,1,ชุด,200,450,core,JLCPCB/ร้าน PCB,หรือ etched เอง
+ควบคุม,C03,อุปกรณ์ PCB,R/C/Q/D/conn/socket 2x15,1,ชุด,400,800,core,Shopee/Element14,TVS P6KE16A + PTC 3A; ดู hardware/pcb/bom.csv
+ควบคุม,C04,Buck 5 V 3 A,MP1584 module,1,ตัว,60,120,core,Shopee
+ควบคุม,C05,JST-XH + สาย,2/3/4/5 pin,1,ชุด,150,300,core,Shopee
+ควบคุม,C06,Servo MG90S,metal gear,1,ตัว,100,200,core,Shopee,vent flap
+ชั้นวาง,R01-R03,2020 สำหรับชั้นวาง,20x20 มม. ตัดตามยาว,4.5,m,120,170,plus,Shopee/Lazada/ร้านอลูมิเนียม,post 280×4 + rail 400×4 + 350×4 = 4.12 ม.
+ชั้นวาง,R04,Corner cube 3-way,สำหรับ 2020,8,ตัว,30,50,plus,Shopee,พร้อมสกรู
+ชั้นวาง,R05,ถาด 304 perforated,390x340x15 รู Ø5 @10,2,ใบ,350,550,plus,ร้านสแตนเลส/Shopee,หรือ Al 1.0 / mesh 3x3 ประหยัดกว่า
+ชั้นวาง,R06,Silicone foot,Ø20 มม.,4,ตัว,8,12,plus,Shopee,กันลื่น/กันรอย
+ชั้นวาง,R07,สกรู M5x10 + T-nut,M5 button head + T-nut,32,ชุด,4,6,plus,Shopee,ยึดชั้นวาง
+ชั้นวาง,R08,ขอบ/ริเวท/ซิลิโคน,ชุดทำขอบถาด,1,ชุด,100,200,plus,Shopee,พับขอบ 15 + ย้อน 10
+เสริม,O01,PIR 25 มม.,แทน XPS ผนังหลัง/plenum,2,แผ่น,350,600,plus,ร้านฉนวน,ปลอดภัยกว่า
+เสริม,O02,Glass wool 50 มม.,1x2 ม.,1,แผ่น,150,300,plus,Thai Watsadu,plenum
+เสริม,O03,Raspberry Pi Zero 2 W + กล้อง,time-lapse,1,ชุด,1200,2200,optional,Shopee,แยกจาก safety
+เสริม,O04,SSR สำรอง 25 A,อะไหล่,1,ตัว,250,500,optional,Shopee
+เสริม,O05,พัดลม 120 มม. สำรอง,12 V,1,ตัว,150,300,optional,Shopee
+เสริม,O06,Smoke detector, battery,1,ตัว,250,500,plus,HomePro,ความปลอดภัย
+เสริม,O07,ถังดับเพลิง ABC 1 กก.,ผงเคมีแห้ง 1 กก.,1,ถัง,350,700,plus,HomePro,ความปลอดภัย
+เสริม,O08,ตู้/ชั้นวางเครื่องมือ,Warehouse rack,1,ตัว,1000,2500,optional,Thai Watsadu,ไม่จำเป็น

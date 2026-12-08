@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800mm" height="850mm" viewBox="0 0 800 850" font-family="Tahoma, 'Leelawadee UI', sans-serif">
+  <defs>
+    <marker id="ar5" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto-start-reverse">
+      <path d="M0,0 L8,4 L0,8 z" fill="#111"/>
+    </marker>
+    <pattern id="xps5" width="7" height="7" patternUnits="userSpaceOnUse">
+      <rect width="7" height="7" fill="#eef6fb"/>
+      <path d="M0,7 L7,0" stroke="#9cc3d8" stroke-width="0.5"/>
+    </pattern>
+    <pattern id="ply5" width="5" height="5" patternUnits="userSpaceOnUse">
+      <rect width="5" height="5" fill="#f6ead8"/>
+      <path d="M0,2.5 L5,2.5" stroke="#c9a97a" stroke-width="0.35"/>
+    </pattern>
+    <style>
+      .edge{stroke:#111;stroke-width:1.2;fill:none}
+      .dim{stroke:#0b6;stroke-width:0.35;fill:none;marker-start:url(#ar5);marker-end:url(#ar5)}
+      .ext{stroke:#0b6;stroke-width:0.3;fill:none}
+      .dimtxt{fill:#067a45;font-size:9px;text-anchor:middle}
+      .lab{fill:#111;font-size:8px}
+      .glass{fill:#cfe8ff;stroke:#245a8d;stroke-width:1}
+      .center{stroke:#c33;stroke-width:0.35;stroke-dasharray:10 3 2 3}
+    </style>
+  </defs>
+  <rect width="800" height="850" fill="#fff"/>
+
+  <!-- door face -->
+  <rect x="80" y="70" width="495" height="645" fill="#fdfdfd" stroke="#111" stroke-width="1.3"/>
+  <rect x="90" y="80" width="475" height="625" fill="none" stroke="#ddd" stroke-width="0.8"/>
+  <!-- window -->
+  <rect x="177.5" y="192.5" width="300" height="400" class="glass"/>
+  <rect x="169" y="184" width="317" height="417" fill="none" stroke="#245a8d" stroke-width="0.9"/>
+  <line x1="177.5" y1="192.5" x2="477.5" y2="592.5" stroke="#8bb8d6" stroke-width="0.4"/>
+  <line x1="477.5" y1="192.5" x2="177.5" y2="592.5" stroke="#8bb8d6" stroke-width="0.4"/>
+  <!-- gasket -->
+  <rect x="100" y="90" width="455" height="605" fill="none" stroke="#b66" stroke-width="2.2" stroke-dasharray="2 3" opacity="0.7"/>
+  <!-- hinges -->
+  <g fill="#ddd" stroke="#111" stroke-width="0.8">
+    <rect x="62" y="145" width="18" height="30" rx="1"/>
+    <rect x="62" y="392" width="18" height="30" rx="1"/>
+    <rect x="62" y="640" width="18" height="30" rx="1"/>
+  </g>
+  <!-- latch + handle -->
+  <rect x="575" y="390" width="20" height="34" rx="2" fill="#eee" stroke="#111" stroke-width="0.8"/>
+  <rect x="548" y="374" width="9" height="12" fill="#bbb" stroke="#111" stroke-width="0.6"/>
+  <rect x="548" y="428" width="9" height="12" fill="#bbb" stroke="#111" stroke-width="0.6"/>
+  <path d="M557,380 Q572,380 572,394" fill="none" stroke="#111" stroke-width="3"/>
+  <path d="M557,434 Q572,434 572,420" fill="none" stroke="#111" stroke-width="3"/>
+
+  <!-- dimensions -->
+  <line x1="80" y1="48" x2="80" y2="36" class="ext"/>
+  <line x1="575" y1="48" x2="575" y2="36" class="ext"/>
+  <line x1="80" y1="42" x2="575" y2="42" class="dim"/>
+  <text x="327.5" y="37" class="dimtxt">495</text>
+
+  <line x1="45" y1="70" x2="33" y2="70" class="ext"/>
+  <line x1="45" y1="715" x2="33" y2="715" class="ext"/>
+  <line x1="39" y1="70" x2="39" y2="715" class="dim"/>
+  <text x="31" y="392" class="dimtxt" transform="rotate(-90 31 392)">645</text>
+
+  <line x1="177.5" y1="184" x2="177.5" y2="170" class="ext"/>
+  <line x1="477.5" y1="184" x2="477.5" y2="170" class="ext"/>
+  <line x1="177.5" y1="176" x2="477.5" y2="176" class="dim"/>
+  <text x="327.5" y="171" class="dimtxt">300</text>
+
+  <line x1="477.5" y1="192.5" x2="492" y2="192.5" class="ext"/>
+  <line x1="477.5" y1="592.5" x2="492" y2="592.5" class="ext"/>
+  <line x1="486" y1="192.5" x2="486" y2="592.5" class="dim"/>
+  <text x="498" y="392" class="dimtxt" transform="rotate(-90 498 392)">400</text>
+
+  <!-- hinge spacing -->
+  <line x1="72" y1="175" x2="55" y2="175" class="ext"/>
+  <line x1="72" y1="407" x2="55" y2="407" class="ext"/>
+  <line x1="62" y1="175" x2="62" y2="407" class="dim"/>
+  <text x="52" y="290" class="dimtxt" transform="rotate(-90 52 290)">220</text>
+
+  <!-- centerline -->
+  <line x1="60" y1="392.5" x2="610" y2="392.5" class="center"/>
+
+  <!-- ===== detail: door edge section 3:1 ===== -->
+  <g>
+    <text x="640" y="120" class="lab" font-size="10" font-weight="bold">DETAIL A — ขอบประตู (3:1)</text>
+    <!-- layers from outside (left) to inside (right) -->
+    <!-- plywood 12*3=36 -->
+    <rect x="640" y="180" width="36" height="220" fill="url(#ply5)" stroke="#111" stroke-width="0.7"/>
+    <!-- XPS 25*3=75 -->
+    <rect x="676" y="180" width="75" height="220" fill="url(#xps5)" stroke="#6a9" stroke-width="0.6"/>
+    <!-- liner 0.5*3=1.5 -->
+    <rect x="751" y="180" width="1.5" height="220" fill="#ccc" stroke="#666" stroke-width="0.3"/>
+    <!-- gasket -->
+    <rect x="752.5" y="220" width="7" height="140" fill="#b66" opacity="0.7" stroke="#111" stroke-width="0.4"/>
+    <!-- frame behind -->
+    <rect x="610" y="180" width="30" height="220" fill="#ddd" stroke="#888" stroke-width="0.5" stroke-dasharray="3 2"/>
+    <!-- outer skin line -->
+    <rect x="640" y="180" width="112.5" height="220" fill="none" stroke="#111" stroke-width="0.8"/>
+
+    <!-- screw through ply into frame -->
+    <line x1="622" y1="250" x2="668" y2="250" stroke="#111" stroke-width="3"/>
+    <line x1="668" y1="250" x2="700" y2="250" stroke="#999" stroke-width="1.2" stroke-dasharray="3 2"/>
+    <circle cx="622" cy="250" r="3" fill="#111"/>
+
+    <g class="lab">
+      <text x="614" y="170">frame 2020</text>
+      <text x="640" y="170">ply 12</text>
+      <text x="676" y="170">XPS 25</text>
+      <text x="742" y="170">liner</text>
+      <text x="760" y="300">gasket</text>
+    </g>
+    <!-- dimension 37.5*3=112.5 -->
+    <line x1="640" y1="430" x2="640" y2="442" class="ext"/>
+    <line x1="752.5" y1="430" x2="752.5" y2="442" class="ext"/>
+    <line x1="640" y1="436" x2="752.5" y2="436" class="dim"/>
+    <text x="696" y="450" class="dimtxt">37.5 (3:1)</text>
+
+    <text x="640" y="480" class="lab">หมายเหตุ: ใช้สกรูสั้น + nylon washer</text>
+    <text x="640" y="492" class="lab">หรือกาวซิลิโคน เพื่อลด thermal bridge</text>
+    <text x="640" y="504" class="lab">ห้ามให้สกรูทะลุถึง liner ด้านใน</text>
+    <text x="640" y="516" class="lab">gasket silicone sponge 10×3 ทน 200 °C</text>
+  </g>
+
+  <!-- notes -->
+  <g class="lab">
+    <text x="80" y="745" font-weight="bold">หมายเหตุประตู:</text>
+    <text x="80" y="758">1. กระจก tempered 6 มม. ยึดด้วย silicone ทนร้อน + frame inox</text>
+    <text x="80" y="770">2. บานพับ inox 3 ตัว + backing plate อลูมิเนียม 2 มม. ด้านใน</text>
+    <text x="80" y="782">3. Gasket รอบช่องเปิด 10×3 มม. + toggle latch ปรับแรงกด</text>
+  </g>
+
+  <!-- title block -->
+  <g>
+    <rect x="30" y="795" width="740" height="40" fill="none" stroke="#111" stroke-width="0.8"/>
+    <line x1="30" y1="808" x2="770" y2="808" stroke="#111" stroke-width="0.5"/>
+    <line x1="360" y1="808" x2="360" y2="835" stroke="#111" stroke-width="0.5"/>
+    <line x1="630" y1="808" x2="630" y2="835" stroke="#111" stroke-width="0.5"/>
+    <text x="36" y="804" font-size="10" font-weight="bold">CureBox 100 — DOOR DETAIL</text>
+    <text x="36" y="822" font-size="8">ประตู 495 × 645 × 37.5 • กระจก 300 × 400 • บานพับ 3 ตัว</text>
+    <text x="366" y="822" font-size="8">สเกล 1:1 / detail 3:1 • มม. • ธ.ค. 2569</text>
+    <text x="636" y="822" font-size="8">SHEET 5/9 • DOOR</text>
+    <text x="36" y="831" font-size="7" fill="#555">ไฟล์: hardware/frame/drawings/door.svg</text>
+  </g>
+</svg>

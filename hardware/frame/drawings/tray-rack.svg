@@ -1,0 +1,196 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800mm" height="850mm" viewBox="0 0 800 850" font-family="Tahoma, 'Leelawadee UI', sans-serif">
+  <defs>
+    <marker id="tr-arr" markerWidth="7" markerHeight="7" refX="3.5" refY="3.5" orient="auto-start-reverse">
+      <path d="M0,0 L7,3.5 L0,7 z" fill="#0b6"/>
+    </marker>
+    <marker id="tr-arrg" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto-start-reverse">
+      <path d="M0,0 L8,4 L0,8 z" fill="#0a8"/>
+    </marker>
+    <pattern id="tr-mesh" width="6" height="6" patternUnits="userSpaceOnUse">
+      <rect width="6" height="6" fill="#dbe9f2"/>
+      <path d="M0,6 L6,0" stroke="#7aa7c7" stroke-width="0.45"/>
+    </pattern>
+    <style>
+      .chamber{fill:#fafafa;stroke:#222;stroke-width:1.2}
+      .inner{fill:none;stroke:#999;stroke-width:0.5;stroke-dasharray:4 3}
+      .frame{fill:#e6e6e6;stroke:#333;stroke-width:0.9}
+      .tray{fill:url(#tr-mesh);stroke:#245a8d;stroke-width:0.9}
+      .dim{stroke:#0b6;stroke-width:0.4;fill:none;marker-start:url(#tr-arr);marker-end:url(#tr-arr)}
+      .ext{stroke:#0b6;stroke-width:0.3;fill:none}
+      .dimtxt{fill:#067a45;font-size:9px;text-anchor:middle}
+      .lab{fill:#111;font-size:9px}
+      .small{fill:#444;font-size:7.5px}
+      .air{stroke:#0a8;stroke-width:1.1;fill:none;marker-end:url(#tr-arrg)}
+      .title{fill:#111;font-size:17px;font-weight:bold}
+      .sub{fill:#444;font-size:9px}
+      .tbl{fill:#111;font-size:7.6px}
+      .tblh{fill:#1f4e79;font-size:7.6px;font-weight:bold}
+    </style>
+  </defs>
+  <rect width="800" height="850" fill="#fff"/>
+
+  <text x="30" y="35" class="title">CureBox 100 — TWO-TIER TRAY RACK</text>
+  <text x="30" y="51" class="sub">ชั้นวาง 2 ชั้น + ถาดวางตุ๊กตา • ถอดชั้นบนได้เพื่อโหมดปูนชิ้นใหญ่</text>
+
+  <!-- ================= FRONT VIEW (1:1) ================= -->
+  <rect x="95" y="80" width="435" height="585" class="chamber"/>
+  <rect x="100" y="85" width="425" height="575" class="inner"/>
+  <text x="95" y="75" class="small">ห้องอบภายใน 435 × 435 × 585 (มม.) — มุมมองด้านหน้า</text>
+
+  <!-- rack frame -->
+  <rect x="112.5" y="645" width="400" height="20" class="frame"/>
+  <rect x="112.5" y="345" width="400" height="20" class="frame"/>
+  <rect x="112.5" y="365" width="20" height="280" class="frame"/>
+  <rect x="492.5" y="365" width="20" height="280" class="frame"/>
+
+  <!-- trays -->
+  <rect x="120" y="630" width="390" height="15" class="tray"/>
+  <rect x="120" y="330" width="390" height="15" class="tray"/>
+  <g fill="#245a8d">
+    <circle cx="140" cy="637.5" r="1.6"/><circle cx="170" cy="637.5" r="1.6"/><circle cx="200" cy="637.5" r="1.6"/>
+    <circle cx="230" cy="637.5" r="1.6"/><circle cx="260" cy="637.5" r="1.6"/><circle cx="290" cy="637.5" r="1.6"/>
+    <circle cx="320" cy="637.5" r="1.6"/><circle cx="350" cy="637.5" r="1.6"/><circle cx="380" cy="637.5" r="1.6"/>
+    <circle cx="410" cy="637.5" r="1.6"/><circle cx="440" cy="637.5" r="1.6"/><circle cx="470" cy="637.5" r="1.6"/>
+    <circle cx="140" cy="337.5" r="1.6"/><circle cx="170" cy="337.5" r="1.6"/><circle cx="200" cy="337.5" r="1.6"/>
+    <circle cx="230" cy="337.5" r="1.6"/><circle cx="260" cy="337.5" r="1.6"/><circle cx="290" cy="337.5" r="1.6"/>
+    <circle cx="320" cy="337.5" r="1.6"/><circle cx="350" cy="337.5" r="1.6"/><circle cx="380" cy="337.5" r="1.6"/>
+    <circle cx="410" cy="337.5" r="1.6"/><circle cx="440" cy="337.5" r="1.6"/><circle cx="470" cy="337.5" r="1.6"/>
+  </g>
+
+  <!-- labels inside chamber -->
+  <g class="lab">
+    <line x1="200" y1="330" x2="245" y2="303" stroke="#111" stroke-width="0.4"/>
+    <text x="248" y="300">ถาดบน 390 × 340</text>
+    <line x1="200" y1="630" x2="245" y2="603" stroke="#111" stroke-width="0.4"/>
+    <text x="248" y="600">ถาดล่าง 390 × 340</text>
+    <line x1="132.5" y1="470" x2="175" y2="470" stroke="#111" stroke-width="0.4"/>
+    <text x="178" y="467">โครง 2020 (4 posts 280)</text>
+    <line x1="500" y1="355" x2="450" y2="380" stroke="#111" stroke-width="0.4"/>
+    <text x="447" y="396" text-anchor="end">ถอดชั้นบนได้ (4 สกรู)</text>
+    <line x1="525" y1="100" x2="470" y2="100" stroke="#111" stroke-width="0.4"/>
+    <text x="467" y="97" text-anchor="end">plenum อยู่ด้านหลัง 60 มม.</text>
+  </g>
+
+  <!-- clear height dimensions -->
+  <line x1="330" y1="630" x2="330" y2="365" class="dim"/>
+  <rect x="314" y="488" width="32" height="13" fill="#fff" opacity="0.9"/>
+  <text x="330" y="498" class="dimtxt">265</text>
+  <line x1="330" y1="330" x2="330" y2="80" class="dim"/>
+  <rect x="314" y="196" width="32" height="13" fill="#fff" opacity="0.9"/>
+  <text x="330" y="206" class="dimtxt">250</text>
+
+  <!-- airflow arrows -->
+  <path d="M300,610 L300,575" class="air"/>
+  <path d="M300,310 L300,275" class="air"/>
+  <text x="140" y="560" class="small" fill="#0a8">ลมร้อนผ่านรูตะแกรง ≥ 30%</text>
+
+  <!-- left dimensions -->
+  <line x1="80" y1="80" x2="68" y2="80" class="ext"/>
+  <line x1="80" y1="665" x2="68" y2="665" class="ext"/>
+  <line x1="74" y1="80" x2="74" y2="665" class="dim"/>
+  <text x="65" y="376" class="dimtxt" transform="rotate(-90 65 376)">585</text>
+
+  <line x1="55" y1="80" x2="43" y2="80" class="ext"/>
+  <line x1="55" y1="630" x2="43" y2="630" class="ext"/>
+  <line x1="49" y1="80" x2="49" y2="630" class="dim"/>
+  <text x="40" y="355" class="dimtxt" transform="rotate(-90 40 355)">550 (ชั้นเดียว)</text>
+
+  <!-- bottom dimensions -->
+  <line x1="95" y1="682" x2="95" y2="695" class="ext"/>
+  <line x1="530" y1="682" x2="530" y2="695" class="ext"/>
+  <line x1="95" y1="690" x2="530" y2="690" class="dim"/>
+  <text x="312.5" y="705" class="dimtxt">435 (ภายใน)</text>
+
+  <line x1="112.5" y1="712" x2="112.5" y2="725" class="ext"/>
+  <line x1="512.5" y1="712" x2="512.5" y2="725" class="ext"/>
+  <line x1="112.5" y1="720" x2="512.5" y2="720" class="dim"/>
+  <text x="312.5" y="735" class="dimtxt">400 (rack)</text>
+
+  <line x1="120" y1="742" x2="120" y2="755" class="ext"/>
+  <line x1="510" y1="742" x2="510" y2="755" class="ext"/>
+  <line x1="120" y1="750" x2="510" y2="750" class="dim"/>
+  <text x="315" y="765" class="dimtxt">390 (tray)</text>
+
+  <!-- ================= ISO INSET ================= -->
+  <g>
+    <text x="560" y="82" class="tblh">ชั้นวาง 2 ชั้น (ISO ไม่สเกล)</text>
+    <!-- posts -->
+    <g stroke="#333" stroke-width="3" fill="none">
+      <line x1="575" y1="255" x2="575" y2="135"/>
+      <line x1="745" y1="255" x2="745" y2="135"/>
+      <line x1="615" y1="230" x2="615" y2="110"/>
+      <line x1="785" y1="230" x2="785" y2="110"/>
+    </g>
+    <!-- frame rails -->
+    <g stroke="#333" stroke-width="2" fill="none">
+      <polygon points="575,255 745,255 785,230 615,230"/>
+      <polygon points="575,135 745,135 785,110 615,110"/>
+      <polygon points="575,185 745,185 785,160 615,160"/>
+    </g>
+    <!-- lower tray -->
+    <polygon points="580,225 740,225 780,200 620,200" fill="#dbe9f2" stroke="#245a8d" stroke-width="1.2"/>
+    <!-- upper tray -->
+    <polygon points="580,145 740,145 780,120 620,120" fill="#dbe9f2" stroke="#245a8d" stroke-width="1.2"/>
+    <text x="680" y="196" class="small" text-anchor="middle">ชั้นล่าง</text>
+    <text x="680" y="116" class="small" text-anchor="middle">ชั้นบน</text>
+    <text x="680" y="280" class="small" text-anchor="middle" fill="#666">ISO ไม่สเกล</text>
+  </g>
+
+  <!-- ================= TABLE ================= -->
+  <g>
+    <text x="560" y="315" class="tblh">ตำแหน่งชั้น / ระยะว่าง</text>
+    <line x1="560" y1="321" x2="782" y2="321" stroke="#1f4e79" stroke-width="0.6"/>
+    <text x="560" y="334" class="tblh">ชั้น</text>
+    <text x="615" y="334" class="tblh">จากพื้น</text>
+    <text x="668" y="334" class="tblh">ว่าง</text>
+    <text x="706" y="334" class="tblh">ใช้งาน</text>
+    <line x1="560" y1="339" x2="782" y2="339" stroke="#999" stroke-width="0.3"/>
+    <text x="560" y="351" class="tbl">ล่าง</text>
+    <text x="615" y="351" class="tbl">35 มม.</text>
+    <text x="668" y="351" class="tbl">265 มม.</text>
+    <text x="706" y="351" class="tbl">เรซิ่น/ปูนเล็ก</text>
+    <text x="560" y="365" class="tbl">บน</text>
+    <text x="615" y="365" class="tbl">335 มม.</text>
+    <text x="668" y="365" class="tbl">250 มม.</text>
+    <text x="706" y="365" class="tbl">เรซิ่น/ปูนเล็ก</text>
+    <text x="560" y="379" class="tbl">เดียว</text>
+    <text x="615" y="379" class="tbl">35 มม.</text>
+    <text x="668" y="379" class="tbl">550 มม.</text>
+    <text x="706" y="379" class="tbl">ปูนชิ้นใหญ่</text>
+    <line x1="560" y1="386" x2="782" y2="386" stroke="#999" stroke-width="0.3"/>
+  </g>
+
+  <!-- ================= NOTES ================= -->
+  <g class="tbl">
+    <text x="560" y="405" class="tblh">สเปกถาด</text>
+    <text x="560" y="419">• 390 × 340 × 15 มม. (พับขอบ)</text>
+    <text x="560" y="432">• 304 perforated 1.0 มม. รู Ø5 @10</text>
+    <text x="560" y="445">• หรือ mesh 304 3 × 3 มม.</text>
+    <text x="560" y="458">• รับน้ำหนัก ≤ 5 กก./ชั้น</text>
+    <text x="560" y="471">• เว้น 25 มม. จาก plenum ด้านหลัง</text>
+
+    <text x="560" y="493" class="tblh">โครง</text>
+    <text x="560" y="507">• 2020 20×20: post 280 ×4</text>
+    <text x="560" y="520">• rail 400 ×4 + rail 350 ×4</text>
+    <text x="560" y="533">• corner cube 8 + M5/T-nut</text>
+    <text x="560" y="546">• ถอดชั้นบน = โหมดชั้นเดียว</text>
+  </g>
+
+  <!-- note under front view -->
+  <g class="small">
+    <text x="95" y="782">หมายเหตุ: ระยะชั้นวัดจากพื้นห้องอบ; ถาดบนถอดได้ด้วยสกรู 4 ตัว; ห้ามวางของปิดรูตะแกรงเกิน 70%</text>
+  </g>
+
+  <!-- title block -->
+  <g>
+    <rect x="30" y="795" width="740" height="40" fill="none" stroke="#111" stroke-width="0.8"/>
+    <line x1="30" y1="808" x2="770" y2="808" stroke="#111" stroke-width="0.5"/>
+    <line x1="360" y1="808" x2="360" y2="835" stroke="#111" stroke-width="0.5"/>
+    <line x1="630" y1="808" x2="630" y2="835" stroke="#111" stroke-width="0.5"/>
+    <text x="36" y="804" font-size="10" font-weight="bold">CureBox 100 — TRAY RACK / 2-TIER</text>
+    <text x="36" y="822" font-size="8">ชั้นวาง 2 ชั้น + ถาด 390×340 • สเกล 1:1 (มุมมองหลัก)</text>
+    <text x="366" y="822" font-size="8">หน่วย มม. • ธ.ค. 2569</text>
+    <text x="636" y="822" font-size="8">SHEET 7/9 • RACK</text>
+    <text x="36" y="832" font-size="7" fill="#555">ไฟล์: hardware/frame/drawings/tray-rack.svg</text>
+  </g>
+</svg>

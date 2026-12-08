@@ -1,0 +1,676 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1760" viewBox="0 0 1200 1760" font-family="Tahoma, Leelawadee UI, sans-serif">
+<defs><style>
+.box{fill:#fff;stroke:#111;stroke-width:1.2}
+.sec{fill:#f6f9fc;stroke:#245a8d;stroke-width:1.2}
+.pwr{fill:#fff7e6;stroke:#a86000;stroke-width:1.2}
+.gnd{fill:#f2fff2;stroke:#0a6b0a;stroke-width:1.0}
+.t{fill:#111;font-size:13px}
+.tb{fill:#111;font-size:15px;font-weight:bold}
+.th{fill:#fff;font-size:13px;font-weight:bold}
+.net{fill:#0a5a2a;font-size:13px}
+.small{fill:#333;font-size:11px}
+.title{fill:#111;font-size:26px;font-weight:bold}
+.warn{fill:#a00000;font-size:13px;font-weight:bold}
+.line{stroke:#111;stroke-width:1.2;fill:none}
+.arrow{stroke:#111;stroke-width:1.6;fill:none;marker-end:url(#ar)}
+</style>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M 0 0 L 10 5 L 0 10 z" fill="#111"/></marker></defs>
+<rect x="0" y="0" width="1200" height="1760" rx="0" class="box"/>
+<text x="28" y="38" class="title" text-anchor="start">CureBox 100 - SCHEMATIC / WIRING DIAGRAM (SELV side)</text>
+<text x="28" y="60" class="small" text-anchor="start">PCB CureBox100.kicad_pcb - 140 x 100 mm - 2 layers - ESP32 DevKit V1 30-pin</text>
+<text x="28" y="76" class="warn" text-anchor="start">12 V DC only. No mains voltage on this board.</text>
+<line x1="28" y1="86" x2="1172" y2="86" class="line"/>
+<text x="28" y="104" class="tb" text-anchor="start">1) 12 V INPUT, PROTECTION AND 5 V BUCK</text>
+<rect x="28" y="118" width="132" height="70" rx="3" class="pwr"/>
+<text x="36" y="138" class="tb" text-anchor="start">J1  12V IN</text>
+<text x="36" y="158" class="t" text-anchor="start">1 +12V_IN</text>
+<text x="36" y="173" class="t" text-anchor="start">2 GND</text>
+<line x1="163" y1="153" x2="179" y2="153" class="arrow"/>
+<rect x="182" y="118" width="132" height="70" rx="3" class="pwr"/>
+<text x="190" y="138" class="tb" text-anchor="start">F1  3 A PTC</text>
+<text x="190" y="158" class="t" text-anchor="start">resettable fuse</text>
+<line x1="317" y1="153" x2="333" y2="153" class="arrow"/>
+<rect x="336" y="118" width="132" height="70" rx="3" class="pwr"/>
+<text x="344" y="138" class="tb" text-anchor="start">D1  SS34</text>
+<text x="344" y="158" class="t" text-anchor="start">reverse polarity</text>
+<text x="344" y="173" class="t" text-anchor="start">cathode -&gt; +12V</text>
+<line x1="471" y1="153" x2="487" y2="153" class="arrow"/>
+<rect x="490" y="118" width="132" height="70" rx="3" class="box"/>
+<text x="498" y="138" class="tb" text-anchor="start">+12V RAIL</text>
+<text x="498" y="158" class="small" text-anchor="start">C1 470uF/25V</text>
+<text x="498" y="173" class="small" text-anchor="start">TVS1 P6KE16A</text>
+<text x="498" y="188" class="small" text-anchor="start">D2 D3 flyback</text>
+<line x1="625" y1="153" x2="641" y2="153" class="arrow"/>
+<rect x="644" y="118" width="132" height="70" rx="3" class="box"/>
+<text x="652" y="138" class="tb" text-anchor="start">U2  MP1584</text>
+<text x="652" y="158" class="small" text-anchor="start">IN+ 1  +12V</text>
+<text x="652" y="173" class="small" text-anchor="start">IN- 2  GND</text>
+<text x="652" y="188" class="small" text-anchor="start">OUT+ 3 +5V</text>
+<text x="652" y="203" class="small" text-anchor="start">OUT- 4 GND</text>
+<line x1="779" y1="153" x2="795" y2="153" class="arrow"/>
+<rect x="798" y="118" width="132" height="70" rx="3" class="box"/>
+<text x="806" y="138" class="tb" text-anchor="start">+5V RAIL</text>
+<text x="806" y="158" class="small" text-anchor="start">C2 470uF/10V</text>
+<text x="806" y="173" class="small" text-anchor="start">C3 100nF</text>
+<text x="806" y="188" class="small" text-anchor="start">J2.1 J5.1 BZ1.1</text>
+<text x="28" y="208" class="small" text-anchor="start">J1.1 -&gt; F1 -&gt; D1 -&gt; +12V -&gt; U2.1 | U2.3 = +5V -&gt; U1.16 (VIN), J2.1, J5.1, BZ1.1</text>
+<text x="28" y="224" class="small" text-anchor="start">TVS1 cathode to +12V, anode to GND.  C1 on +12V, C2/C3 on +5V.  Set U2 output to 5.0-5.1 V before connecting U1.</text>
+<text x="28" y="246" class="tb" text-anchor="start">2) ESP32 DevKit V1 30-pin socket (U1) - pin 1 top-left, USB at the bottom</text>
+<rect x="28" y="258" width="285" height="260" rx="2" class="box"/>
+<rect x="28" y="258" width="285" height="18" fill="#245a8d"/>
+<text x="32" y="271" class="th" text-anchor="start">pin</text>
+<text x="70" y="271" class="th" text-anchor="start">label</text>
+<text x="122" y="271" class="th" text-anchor="start">net</text>
+<text x="222" y="271" class="th" text-anchor="start">note</text>
+<text x="32" y="290" class="t" text-anchor="start">1</text>
+<text x="70" y="290" class="t" text-anchor="start">3V3</text>
+<text x="122" y="290" class="t" text-anchor="start">+3V3</text>
+<text x="222" y="290" class="t" text-anchor="start">3.3 V out</text>
+<line x1="28" y1="279" x2="313" y2="279" class="line"/>
+<text x="32" y="306" class="t" text-anchor="start">2</text>
+<text x="70" y="306" class="t" text-anchor="start">EN</text>
+<text x="122" y="306" class="t" text-anchor="start">-</text>
+<text x="222" y="306" class="t" text-anchor="start">enable</text>
+<line x1="28" y1="295" x2="313" y2="295" class="line"/>
+<text x="32" y="322" class="t" text-anchor="start">3</text>
+<text x="70" y="322" class="t" text-anchor="start">36</text>
+<text x="122" y="322" class="t" text-anchor="start">-</text>
+<text x="222" y="322" class="t" text-anchor="start">input only</text>
+<line x1="28" y1="311" x2="313" y2="311" class="line"/>
+<text x="32" y="338" class="t" text-anchor="start">4</text>
+<text x="70" y="338" class="t" text-anchor="start">39</text>
+<text x="122" y="338" class="t" text-anchor="start">-</text>
+<text x="222" y="338" class="t" text-anchor="start">input only</text>
+<line x1="28" y1="327" x2="313" y2="327" class="line"/>
+<text x="32" y="354" class="t" text-anchor="start">5</text>
+<text x="70" y="354" class="t" text-anchor="start">34</text>
+<text x="122" y="354" class="t" text-anchor="start">DOOR</text>
+<text x="222" y="354" class="t" text-anchor="start">input only</text>
+<line x1="28" y1="343" x2="313" y2="343" class="line"/>
+<text x="32" y="370" class="t" text-anchor="start">6</text>
+<text x="70" y="370" class="t" text-anchor="start">35</text>
+<text x="122" y="370" class="t" text-anchor="start">-</text>
+<text x="222" y="370" class="t" text-anchor="start">input only</text>
+<line x1="28" y1="359" x2="313" y2="359" class="line"/>
+<text x="32" y="386" class="t" text-anchor="start">7</text>
+<text x="70" y="386" class="t" text-anchor="start">32</text>
+<text x="122" y="386" class="t" text-anchor="start">DS2</text>
+<text x="222" y="386" class="t" text-anchor="start"></text>
+<line x1="28" y1="375" x2="313" y2="375" class="line"/>
+<text x="32" y="402" class="t" text-anchor="start">8</text>
+<text x="70" y="402" class="t" text-anchor="start">33</text>
+<text x="122" y="402" class="t" text-anchor="start">DS3</text>
+<text x="222" y="402" class="t" text-anchor="start"></text>
+<line x1="28" y1="391" x2="313" y2="391" class="line"/>
+<text x="32" y="418" class="t" text-anchor="start">9</text>
+<text x="70" y="418" class="t" text-anchor="start">25</text>
+<text x="122" y="418" class="t" text-anchor="start">SSR_BASE</text>
+<text x="222" y="418" class="t" text-anchor="start"></text>
+<line x1="28" y1="407" x2="313" y2="407" class="line"/>
+<text x="32" y="434" class="t" text-anchor="start">10</text>
+<text x="70" y="434" class="t" text-anchor="start">26</text>
+<text x="122" y="434" class="t" text-anchor="start">FAN_GATE</text>
+<text x="222" y="434" class="t" text-anchor="start"></text>
+<line x1="28" y1="423" x2="313" y2="423" class="line"/>
+<text x="32" y="450" class="t" text-anchor="start">11</text>
+<text x="70" y="450" class="t" text-anchor="start">27</text>
+<text x="122" y="450" class="t" text-anchor="start">VENT_GATE</text>
+<text x="222" y="450" class="t" text-anchor="start"></text>
+<line x1="28" y1="439" x2="313" y2="439" class="line"/>
+<text x="32" y="466" class="t" text-anchor="start">12</text>
+<text x="70" y="466" class="t" text-anchor="start">14</text>
+<text x="122" y="466" class="t" text-anchor="start">-</text>
+<text x="222" y="466" class="t" text-anchor="start"></text>
+<line x1="28" y1="455" x2="313" y2="455" class="line"/>
+<text x="32" y="482" class="t" text-anchor="start">13</text>
+<text x="70" y="482" class="t" text-anchor="start">12</text>
+<text x="122" y="482" class="t" text-anchor="start">-</text>
+<text x="222" y="482" class="t" text-anchor="start"></text>
+<line x1="28" y1="471" x2="313" y2="471" class="line"/>
+<text x="32" y="498" class="t" text-anchor="start">14</text>
+<text x="70" y="498" class="t" text-anchor="start">13</text>
+<text x="122" y="498" class="t" text-anchor="start">SERVO</text>
+<text x="222" y="498" class="t" text-anchor="start"></text>
+<line x1="28" y1="487" x2="313" y2="487" class="line"/>
+<text x="32" y="514" class="t" text-anchor="start">15</text>
+<text x="70" y="514" class="t" text-anchor="start">GND</text>
+<text x="122" y="514" class="t" text-anchor="start">GND</text>
+<text x="222" y="514" class="t" text-anchor="start">ground</text>
+<line x1="28" y1="503" x2="313" y2="503" class="line"/>
+<rect x="328" y="258" width="285" height="260" rx="2" class="box"/>
+<rect x="328" y="258" width="285" height="18" fill="#245a8d"/>
+<text x="332" y="271" class="th" text-anchor="start">pin</text>
+<text x="370" y="271" class="th" text-anchor="start">label</text>
+<text x="422" y="271" class="th" text-anchor="start">net</text>
+<text x="522" y="271" class="th" text-anchor="start">note</text>
+<text x="332" y="290" class="t" text-anchor="start">16</text>
+<text x="370" y="290" class="t" text-anchor="start">VIN</text>
+<text x="422" y="290" class="t" text-anchor="start">+5V</text>
+<text x="522" y="290" class="t" text-anchor="start">5 V in</text>
+<line x1="328" y1="279" x2="613" y2="279" class="line"/>
+<text x="332" y="306" class="t" text-anchor="start">17</text>
+<text x="370" y="306" class="t" text-anchor="start">GND</text>
+<text x="422" y="306" class="t" text-anchor="start">GND</text>
+<text x="522" y="306" class="t" text-anchor="start">ground</text>
+<line x1="328" y1="295" x2="613" y2="295" class="line"/>
+<text x="332" y="322" class="t" text-anchor="start">18</text>
+<text x="370" y="322" class="t" text-anchor="start">15</text>
+<text x="422" y="322" class="t" text-anchor="start">-</text>
+<text x="522" y="322" class="t" text-anchor="start"></text>
+<line x1="328" y1="311" x2="613" y2="311" class="line"/>
+<text x="332" y="338" class="t" text-anchor="start">19</text>
+<text x="370" y="338" class="t" text-anchor="start">2</text>
+<text x="422" y="338" class="t" text-anchor="start">-</text>
+<text x="522" y="338" class="t" text-anchor="start"></text>
+<line x1="328" y1="327" x2="613" y2="327" class="line"/>
+<text x="332" y="354" class="t" text-anchor="start">20</text>
+<text x="370" y="354" class="t" text-anchor="start">4</text>
+<text x="422" y="354" class="t" text-anchor="start">DS1</text>
+<text x="522" y="354" class="t" text-anchor="start"></text>
+<line x1="328" y1="343" x2="613" y2="343" class="line"/>
+<text x="332" y="370" class="t" text-anchor="start">21</text>
+<text x="370" y="370" class="t" text-anchor="start">16</text>
+<text x="422" y="370" class="t" text-anchor="start">BUZ_GATE</text>
+<text x="522" y="370" class="t" text-anchor="start"></text>
+<line x1="328" y1="359" x2="613" y2="359" class="line"/>
+<text x="332" y="386" class="t" text-anchor="start">22</text>
+<text x="370" y="386" class="t" text-anchor="start">17</text>
+<text x="422" y="386" class="t" text-anchor="start">ENC_A</text>
+<text x="522" y="386" class="t" text-anchor="start"></text>
+<line x1="328" y1="375" x2="613" y2="375" class="line"/>
+<text x="332" y="402" class="t" text-anchor="start">23</text>
+<text x="370" y="402" class="t" text-anchor="start">5</text>
+<text x="422" y="402" class="t" text-anchor="start">-</text>
+<text x="522" y="402" class="t" text-anchor="start"></text>
+<line x1="328" y1="391" x2="613" y2="391" class="line"/>
+<text x="332" y="418" class="t" text-anchor="start">24</text>
+<text x="370" y="418" class="t" text-anchor="start">18</text>
+<text x="422" y="418" class="t" text-anchor="start">ENC_B</text>
+<text x="522" y="418" class="t" text-anchor="start"></text>
+<line x1="328" y1="407" x2="613" y2="407" class="line"/>
+<text x="332" y="434" class="t" text-anchor="start">25</text>
+<text x="370" y="434" class="t" text-anchor="start">19</text>
+<text x="422" y="434" class="t" text-anchor="start">ENC_SW</text>
+<text x="522" y="434" class="t" text-anchor="start"></text>
+<line x1="328" y1="423" x2="613" y2="423" class="line"/>
+<text x="332" y="450" class="t" text-anchor="start">26</text>
+<text x="370" y="450" class="t" text-anchor="start">21</text>
+<text x="422" y="450" class="t" text-anchor="start">SDA</text>
+<text x="522" y="450" class="t" text-anchor="start"></text>
+<line x1="328" y1="439" x2="613" y2="439" class="line"/>
+<text x="332" y="466" class="t" text-anchor="start">27</text>
+<text x="370" y="466" class="t" text-anchor="start">RX</text>
+<text x="422" y="466" class="t" text-anchor="start">-</text>
+<text x="522" y="466" class="t" text-anchor="start">UART0</text>
+<line x1="328" y1="455" x2="613" y2="455" class="line"/>
+<text x="332" y="482" class="t" text-anchor="start">28</text>
+<text x="370" y="482" class="t" text-anchor="start">TX</text>
+<text x="422" y="482" class="t" text-anchor="start">-</text>
+<text x="522" y="482" class="t" text-anchor="start">UART0</text>
+<line x1="328" y1="471" x2="613" y2="471" class="line"/>
+<text x="332" y="498" class="t" text-anchor="start">29</text>
+<text x="370" y="498" class="t" text-anchor="start">22</text>
+<text x="422" y="498" class="t" text-anchor="start">SCL</text>
+<text x="522" y="498" class="t" text-anchor="start"></text>
+<line x1="328" y1="487" x2="613" y2="487" class="line"/>
+<text x="332" y="514" class="t" text-anchor="start">30</text>
+<text x="370" y="514" class="t" text-anchor="start">23</text>
+<text x="422" y="514" class="t" text-anchor="start">-</text>
+<text x="522" y="514" class="t" text-anchor="start"></text>
+<line x1="328" y1="503" x2="613" y2="503" class="line"/>
+<text x="28" y="558" class="small" text-anchor="start">Orientation: USB connector at the bottom edge (toward the J2/J3/J4 side).
+Square pad = pin 1 (3V3).  GPIO34/35/36/39 are input-only; GPIO0/2/5/12/15 are strapping pins.</text>
+<text x="650" y="258" class="tb" text-anchor="start">3) CONNECTORS - JST-XH 2.50 mm, pin 1 = square pad</text>
+<rect x="650" y="272" width="160" height="64" rx="2" class="box"/>
+<rect x="650" y="272" width="160" height="17" fill="#245a8d"/>
+<text x="654" y="284" class="th" text-anchor="start">pin</text>
+<text x="686" y="284" class="th" text-anchor="start">net / note</text>
+<text x="654" y="302" class="t" text-anchor="start">1</text>
+<text x="686" y="302" class="t" text-anchor="start">+12V_IN</text>
+<line x1="650" y1="292" x2="810" y2="292" class="line"/>
+<text x="654" y="317" class="t" text-anchor="start">2</text>
+<text x="686" y="317" class="t" text-anchor="start">GND</text>
+<line x1="650" y1="307" x2="810" y2="307" class="line"/>
+<text x="654" y="332" class="t" text-anchor="start"></text>
+<text x="686" y="332" class="t" text-anchor="start">from 12 V 5 A PSU</text>
+<line x1="650" y1="322" x2="810" y2="322" class="line"/>
+<text x="650" y="268" class="small" text-anchor="start">J1 - 12V DC input</text>
+<rect x="818" y="272" width="160" height="64" rx="2" class="box"/>
+<rect x="818" y="272" width="160" height="17" fill="#245a8d"/>
+<text x="822" y="284" class="th" text-anchor="start">pin</text>
+<text x="854" y="284" class="th" text-anchor="start">net / note</text>
+<text x="822" y="302" class="t" text-anchor="start">1</text>
+<text x="854" y="302" class="t" text-anchor="start">+5V</text>
+<line x1="818" y1="292" x2="978" y2="292" class="line"/>
+<text x="822" y="317" class="t" text-anchor="start">2</text>
+<text x="854" y="317" class="t" text-anchor="start">SSR_N</text>
+<line x1="818" y1="307" x2="978" y2="307" class="line"/>
+<text x="822" y="332" class="t" text-anchor="start"></text>
+<text x="854" y="332" class="t" text-anchor="start">to SSR input + / -</text>
+<line x1="818" y1="322" x2="978" y2="322" class="line"/>
+<text x="818" y="268" class="small" text-anchor="start">J2 - SSR control</text>
+<rect x="986" y="272" width="160" height="64" rx="2" class="box"/>
+<rect x="986" y="272" width="160" height="17" fill="#245a8d"/>
+<text x="990" y="284" class="th" text-anchor="start">pin</text>
+<text x="1022" y="284" class="th" text-anchor="start">net / note</text>
+<text x="990" y="302" class="t" text-anchor="start">1</text>
+<text x="1022" y="302" class="t" text-anchor="start">+12V</text>
+<line x1="986" y1="292" x2="1146" y2="292" class="line"/>
+<text x="990" y="317" class="t" text-anchor="start">2</text>
+<text x="1022" y="317" class="t" text-anchor="start">FAN_N</text>
+<line x1="986" y1="307" x2="1146" y2="307" class="line"/>
+<text x="990" y="332" class="t" text-anchor="start"></text>
+<text x="1022" y="332" class="t" text-anchor="start">12 V PWM, low-side</text>
+<line x1="986" y1="322" x2="1146" y2="322" class="line"/>
+<text x="986" y="268" class="small" text-anchor="start">J3 - Circulation fan</text>
+<rect x="650" y="362" width="160" height="64" rx="2" class="box"/>
+<rect x="650" y="362" width="160" height="17" fill="#245a8d"/>
+<text x="654" y="374" class="th" text-anchor="start">pin</text>
+<text x="686" y="374" class="th" text-anchor="start">net / note</text>
+<text x="654" y="392" class="t" text-anchor="start">1</text>
+<text x="686" y="392" class="t" text-anchor="start">+12V</text>
+<line x1="650" y1="382" x2="810" y2="382" class="line"/>
+<text x="654" y="407" class="t" text-anchor="start">2</text>
+<text x="686" y="407" class="t" text-anchor="start">VENT_N</text>
+<line x1="650" y1="397" x2="810" y2="397" class="line"/>
+<text x="654" y="422" class="t" text-anchor="start"></text>
+<text x="686" y="422" class="t" text-anchor="start">12 V PWM, low-side</text>
+<line x1="650" y1="412" x2="810" y2="412" class="line"/>
+<text x="650" y="358" class="small" text-anchor="start">J4 - Vent fan</text>
+<rect x="818" y="362" width="160" height="79" rx="2" class="box"/>
+<rect x="818" y="362" width="160" height="17" fill="#245a8d"/>
+<text x="822" y="374" class="th" text-anchor="start">pin</text>
+<text x="854" y="374" class="th" text-anchor="start">net / note</text>
+<text x="822" y="392" class="t" text-anchor="start">1</text>
+<text x="854" y="392" class="t" text-anchor="start">+5V</text>
+<line x1="818" y1="382" x2="978" y2="382" class="line"/>
+<text x="822" y="407" class="t" text-anchor="start">2</text>
+<text x="854" y="407" class="t" text-anchor="start">SERVO</text>
+<line x1="818" y1="397" x2="978" y2="397" class="line"/>
+<text x="822" y="422" class="t" text-anchor="start">3</text>
+<text x="854" y="422" class="t" text-anchor="start">GND</text>
+<line x1="818" y1="412" x2="978" y2="412" class="line"/>
+<text x="822" y="437" class="t" text-anchor="start"></text>
+<text x="854" y="437" class="t" text-anchor="start">MG90S, 5 V</text>
+<line x1="818" y1="427" x2="978" y2="427" class="line"/>
+<text x="818" y="358" class="small" text-anchor="start">J5 - Servo - vent flap</text>
+<rect x="986" y="362" width="160" height="94" rx="2" class="box"/>
+<rect x="986" y="362" width="160" height="17" fill="#245a8d"/>
+<text x="990" y="374" class="th" text-anchor="start">pin</text>
+<text x="1022" y="374" class="th" text-anchor="start">net / note</text>
+<text x="990" y="392" class="t" text-anchor="start">1</text>
+<text x="1022" y="392" class="t" text-anchor="start">GND</text>
+<line x1="986" y1="382" x2="1146" y2="382" class="line"/>
+<text x="990" y="407" class="t" text-anchor="start">2</text>
+<text x="1022" y="407" class="t" text-anchor="start">+3V3</text>
+<line x1="986" y1="397" x2="1146" y2="397" class="line"/>
+<text x="990" y="422" class="t" text-anchor="start">3</text>
+<text x="1022" y="422" class="t" text-anchor="start">SDA</text>
+<line x1="986" y1="412" x2="1146" y2="412" class="line"/>
+<text x="990" y="437" class="t" text-anchor="start">4</text>
+<text x="1022" y="437" class="t" text-anchor="start">SCL</text>
+<line x1="986" y1="427" x2="1146" y2="427" class="line"/>
+<text x="990" y="452" class="t" text-anchor="start"></text>
+<text x="1022" y="452" class="t" text-anchor="start">SSD1306 128x64</text>
+<line x1="986" y1="442" x2="1146" y2="442" class="line"/>
+<text x="986" y="358" class="small" text-anchor="start">J6 - OLED I2C</text>
+<rect x="650" y="452" width="160" height="109" rx="2" class="box"/>
+<rect x="650" y="452" width="160" height="17" fill="#245a8d"/>
+<text x="654" y="464" class="th" text-anchor="start">pin</text>
+<text x="686" y="464" class="th" text-anchor="start">net / note</text>
+<text x="654" y="482" class="t" text-anchor="start">1</text>
+<text x="686" y="482" class="t" text-anchor="start">ENC_A</text>
+<line x1="650" y1="472" x2="810" y2="472" class="line"/>
+<text x="654" y="497" class="t" text-anchor="start">2</text>
+<text x="686" y="497" class="t" text-anchor="start">ENC_B</text>
+<line x1="650" y1="487" x2="810" y2="487" class="line"/>
+<text x="654" y="512" class="t" text-anchor="start">3</text>
+<text x="686" y="512" class="t" text-anchor="start">ENC_SW</text>
+<line x1="650" y1="502" x2="810" y2="502" class="line"/>
+<text x="654" y="527" class="t" text-anchor="start">4</text>
+<text x="686" y="527" class="t" text-anchor="start">GND</text>
+<line x1="650" y1="517" x2="810" y2="517" class="line"/>
+<text x="654" y="542" class="t" text-anchor="start">5</text>
+<text x="686" y="542" class="t" text-anchor="start">+3V3</text>
+<line x1="650" y1="532" x2="810" y2="532" class="line"/>
+<text x="654" y="557" class="t" text-anchor="start"></text>
+<text x="686" y="557" class="t" text-anchor="start">A / B / switch</text>
+<line x1="650" y1="547" x2="810" y2="547" class="line"/>
+<text x="650" y="448" class="small" text-anchor="start">J7 - Rotary encoder</text>
+<rect x="818" y="467" width="160" height="94" rx="2" class="box"/>
+<rect x="818" y="467" width="160" height="17" fill="#245a8d"/>
+<text x="822" y="479" class="th" text-anchor="start">pin</text>
+<text x="854" y="479" class="th" text-anchor="start">net / note</text>
+<text x="822" y="497" class="t" text-anchor="start">1</text>
+<text x="854" y="497" class="t" text-anchor="start">GND</text>
+<line x1="818" y1="487" x2="978" y2="487" class="line"/>
+<text x="822" y="512" class="t" text-anchor="start">2</text>
+<text x="854" y="512" class="t" text-anchor="start">+3V3</text>
+<line x1="818" y1="502" x2="978" y2="502" class="line"/>
+<text x="822" y="527" class="t" text-anchor="start">3</text>
+<text x="854" y="527" class="t" text-anchor="start">SDA</text>
+<line x1="818" y1="517" x2="978" y2="517" class="line"/>
+<text x="822" y="542" class="t" text-anchor="start">4</text>
+<text x="854" y="542" class="t" text-anchor="start">SCL</text>
+<line x1="818" y1="532" x2="978" y2="532" class="line"/>
+<text x="822" y="557" class="t" text-anchor="start"></text>
+<text x="854" y="557" class="t" text-anchor="start">I2C 0x44, RH + backup T</text>
+<line x1="818" y1="547" x2="978" y2="547" class="line"/>
+<text x="818" y="463" class="small" text-anchor="start">J8 - SHT31</text>
+<rect x="986" y="482" width="160" height="79" rx="2" class="box"/>
+<rect x="986" y="482" width="160" height="17" fill="#245a8d"/>
+<text x="990" y="494" class="th" text-anchor="start">pin</text>
+<text x="1022" y="494" class="th" text-anchor="start">net / note</text>
+<text x="990" y="512" class="t" text-anchor="start">1</text>
+<text x="1022" y="512" class="t" text-anchor="start">+3V3</text>
+<line x1="986" y1="502" x2="1146" y2="502" class="line"/>
+<text x="990" y="527" class="t" text-anchor="start">2</text>
+<text x="1022" y="527" class="t" text-anchor="start">DS1</text>
+<line x1="986" y1="517" x2="1146" y2="517" class="line"/>
+<text x="990" y="542" class="t" text-anchor="start">3</text>
+<text x="1022" y="542" class="t" text-anchor="start">GND</text>
+<line x1="986" y1="532" x2="1146" y2="532" class="line"/>
+<text x="990" y="557" class="t" text-anchor="start"></text>
+<text x="1022" y="557" class="t" text-anchor="start">PID sensor, GPIO4</text>
+<line x1="986" y1="547" x2="1146" y2="547" class="line"/>
+<text x="986" y="478" class="small" text-anchor="start">J9 - DS18B20 chamber</text>
+<rect x="650" y="587" width="160" height="79" rx="2" class="box"/>
+<rect x="650" y="587" width="160" height="17" fill="#245a8d"/>
+<text x="654" y="599" class="th" text-anchor="start">pin</text>
+<text x="686" y="599" class="th" text-anchor="start">net / note</text>
+<text x="654" y="617" class="t" text-anchor="start">1</text>
+<text x="686" y="617" class="t" text-anchor="start">+3V3</text>
+<line x1="650" y1="607" x2="810" y2="607" class="line"/>
+<text x="654" y="632" class="t" text-anchor="start">2</text>
+<text x="686" y="632" class="t" text-anchor="start">DS2</text>
+<line x1="650" y1="622" x2="810" y2="622" class="line"/>
+<text x="654" y="647" class="t" text-anchor="start">3</text>
+<text x="686" y="647" class="t" text-anchor="start">GND</text>
+<line x1="650" y1="637" x2="810" y2="637" class="line"/>
+<text x="654" y="662" class="t" text-anchor="start"></text>
+<text x="686" y="662" class="t" text-anchor="start">plenum, GPIO32</text>
+<line x1="650" y1="652" x2="810" y2="652" class="line"/>
+<text x="650" y="583" class="small" text-anchor="start">J10 - DS18B20 limit</text>
+<rect x="818" y="587" width="160" height="79" rx="2" class="box"/>
+<rect x="818" y="587" width="160" height="17" fill="#245a8d"/>
+<text x="822" y="599" class="th" text-anchor="start">pin</text>
+<text x="854" y="599" class="th" text-anchor="start">net / note</text>
+<text x="822" y="617" class="t" text-anchor="start">1</text>
+<text x="854" y="617" class="t" text-anchor="start">+3V3</text>
+<line x1="818" y1="607" x2="978" y2="607" class="line"/>
+<text x="822" y="632" class="t" text-anchor="start">2</text>
+<text x="854" y="632" class="t" text-anchor="start">DS3</text>
+<line x1="818" y1="622" x2="978" y2="622" class="line"/>
+<text x="822" y="647" class="t" text-anchor="start">3</text>
+<text x="854" y="647" class="t" text-anchor="start">GND</text>
+<line x1="818" y1="637" x2="978" y2="637" class="line"/>
+<text x="822" y="662" class="t" text-anchor="start"></text>
+<text x="854" y="662" class="t" text-anchor="start">optional, GPIO33</text>
+<line x1="818" y1="652" x2="978" y2="652" class="line"/>
+<text x="818" y="583" class="small" text-anchor="start">J11 - DS18B20 ambient</text>
+<rect x="986" y="587" width="160" height="64" rx="2" class="box"/>
+<rect x="986" y="587" width="160" height="17" fill="#245a8d"/>
+<text x="990" y="599" class="th" text-anchor="start">pin</text>
+<text x="1022" y="599" class="th" text-anchor="start">net / note</text>
+<text x="990" y="617" class="t" text-anchor="start">1</text>
+<text x="1022" y="617" class="t" text-anchor="start">DOOR</text>
+<line x1="986" y1="607" x2="1146" y2="607" class="line"/>
+<text x="990" y="632" class="t" text-anchor="start">2</text>
+<text x="1022" y="632" class="t" text-anchor="start">GND</text>
+<line x1="986" y1="622" x2="1146" y2="622" class="line"/>
+<text x="990" y="647" class="t" text-anchor="start"></text>
+<text x="1022" y="647" class="t" text-anchor="start">LOW = closed</text>
+<line x1="986" y1="637" x2="1146" y2="637" class="line"/>
+<text x="986" y="583" class="small" text-anchor="start">J12 - Door switch</text>
+<rect x="650" y="692" width="160" height="94" rx="2" class="box"/>
+<rect x="650" y="692" width="160" height="17" fill="#245a8d"/>
+<text x="654" y="704" class="th" text-anchor="start">pin</text>
+<text x="686" y="704" class="th" text-anchor="start">net / note</text>
+<text x="654" y="722" class="t" text-anchor="start">1</text>
+<text x="686" y="722" class="t" text-anchor="start">GND</text>
+<line x1="650" y1="712" x2="810" y2="712" class="line"/>
+<text x="654" y="737" class="t" text-anchor="start">2</text>
+<text x="686" y="737" class="t" text-anchor="start">+3V3</text>
+<line x1="650" y1="727" x2="810" y2="727" class="line"/>
+<text x="654" y="752" class="t" text-anchor="start">3</text>
+<text x="686" y="752" class="t" text-anchor="start">SDA</text>
+<line x1="650" y1="742" x2="810" y2="742" class="line"/>
+<text x="654" y="767" class="t" text-anchor="start">4</text>
+<text x="686" y="767" class="t" text-anchor="start">SCL</text>
+<line x1="650" y1="757" x2="810" y2="757" class="line"/>
+<text x="654" y="782" class="t" text-anchor="start"></text>
+<text x="686" y="782" class="t" text-anchor="start">external display / logger</text>
+<line x1="650" y1="772" x2="810" y2="772" class="line"/>
+<text x="650" y="688" class="small" text-anchor="start">J14 - Spare I2C</text>
+<text x="28" y="930" class="tb" text-anchor="start">4) LOW-SIDE DRIVERS</text>
+<rect x="28" y="942" width="732" height="89" rx="2" class="box"/>
+<rect x="28" y="942" width="732" height="19" fill="#245a8d"/>
+<text x="32" y="956" class="th" text-anchor="start">ref</text>
+<text x="72" y="956" class="th" text-anchor="start">part</text>
+<text x="154" y="956" class="th" text-anchor="start">input</text>
+<text x="404" y="956" class="th" text-anchor="start">output</text>
+<text x="614" y="956" class="th" text-anchor="start">note</text>
+<text x="32" y="976" class="t" text-anchor="start">Q1</text>
+<text x="72" y="976" class="t" text-anchor="start">PN2222A</text>
+<text x="154" y="976" class="t" text-anchor="start">GPIO25 / R1 1k -&gt; B, R2 10k pulldown</text>
+<text x="404" y="976" class="t" text-anchor="start">C -&gt; J2.2 SSR_N, E -&gt; GND</text>
+<text x="614" y="976" class="t" text-anchor="start">SSR DC input</text>
+<line x1="28" y1="964" x2="760" y2="964" class="line"/>
+<text x="32" y="993" class="t" text-anchor="start">Q2</text>
+<text x="72" y="993" class="t" text-anchor="start">IRLZ44N</text>
+<text x="154" y="993" class="t" text-anchor="start">GPIO26 / R3 220R -&gt; G, R4 100k pulldown</text>
+<text x="404" y="993" class="t" text-anchor="start">D -&gt; J3.2 FAN_N, S -&gt; GND</text>
+<text x="614" y="993" class="t" text-anchor="start">D2 1N5819 flyback</text>
+<line x1="28" y1="981" x2="760" y2="981" class="line"/>
+<text x="32" y="1010" class="t" text-anchor="start">Q3</text>
+<text x="72" y="1010" class="t" text-anchor="start">IRLZ44N</text>
+<text x="154" y="1010" class="t" text-anchor="start">GPIO27 / R5 220R -&gt; G, R6 100k pulldown</text>
+<text x="404" y="1010" class="t" text-anchor="start">D -&gt; J4.2 VENT_N, S -&gt; GND</text>
+<text x="614" y="1010" class="t" text-anchor="start">D3 1N5819 flyback</text>
+<line x1="28" y1="998" x2="760" y2="998" class="line"/>
+<text x="32" y="1027" class="t" text-anchor="start">Q4</text>
+<text x="72" y="1027" class="t" text-anchor="start">PN2222A</text>
+<text x="154" y="1027" class="t" text-anchor="start">GPIO16 / R7 1k -&gt; B, R8 10k pulldown</text>
+<text x="404" y="1027" class="t" text-anchor="start">C -&gt; BZ1.2 BUZ_N, E -&gt; GND</text>
+<text x="614" y="1027" class="t" text-anchor="start">D5 1N4148 flyback</text>
+<line x1="28" y1="1015" x2="760" y2="1015" class="line"/>
+<text x="28" y="1062" class="small" text-anchor="start">J2 pin 1 = +5V, pin 2 = SSR_N.  SSR input is 3-32 V DC; the PCB only switches the DC control side.
+J3/J4 pin 1 = +12V, pin 2 = switched low side.  Fans must be 12 V 2-wire (no PWM input needed).</text>
+<text x="28" y="1120" class="tb" text-anchor="start">5) PASSIVES AND SUPPORT PARTS</text>
+<rect x="28" y="1132" width="472" height="349" rx="2" class="box"/>
+<rect x="28" y="1132" width="472" height="17" fill="#245a8d"/>
+<text x="32" y="1144" class="th" text-anchor="start">ref</text>
+<text x="84" y="1144" class="th" text-anchor="start">value</text>
+<text x="204" y="1144" class="th" text-anchor="start">connections</text>
+<text x="32" y="1162" class="t" text-anchor="start">BZ1</text>
+<text x="84" y="1162" class="t" text-anchor="start">5V buzzer</text>
+<text x="204" y="1162" class="t" text-anchor="start">1 -&gt; +5V | 2 -&gt; BUZ_N</text>
+<line x1="28" y1="1152" x2="500" y2="1152" class="line"/>
+<text x="32" y="1177" class="t" text-anchor="start">C1</text>
+<text x="84" y="1177" class="t" text-anchor="start">470uF 25V</text>
+<text x="204" y="1177" class="t" text-anchor="start">1 -&gt; +12V | 2 -&gt; GND</text>
+<line x1="28" y1="1167" x2="500" y2="1167" class="line"/>
+<text x="32" y="1192" class="t" text-anchor="start">C2</text>
+<text x="84" y="1192" class="t" text-anchor="start">470uF 10V</text>
+<text x="204" y="1192" class="t" text-anchor="start">1 -&gt; +5V | 2 -&gt; GND</text>
+<line x1="28" y1="1182" x2="500" y2="1182" class="line"/>
+<text x="32" y="1207" class="t" text-anchor="start">C3</text>
+<text x="84" y="1207" class="t" text-anchor="start">100nF</text>
+<text x="204" y="1207" class="t" text-anchor="start">1 -&gt; +5V | 2 -&gt; GND</text>
+<line x1="28" y1="1197" x2="500" y2="1197" class="line"/>
+<text x="32" y="1222" class="t" text-anchor="start">C4</text>
+<text x="84" y="1222" class="t" text-anchor="start">100nF</text>
+<text x="204" y="1222" class="t" text-anchor="start">1 -&gt; +3V3 | 2 -&gt; GND</text>
+<line x1="28" y1="1212" x2="500" y2="1212" class="line"/>
+<text x="32" y="1237" class="t" text-anchor="start">C5</text>
+<text x="84" y="1237" class="t" text-anchor="start">100nF</text>
+<text x="204" y="1237" class="t" text-anchor="start">1 -&gt; +3V3 | 2 -&gt; GND</text>
+<line x1="28" y1="1227" x2="500" y2="1227" class="line"/>
+<text x="32" y="1252" class="t" text-anchor="start">C6</text>
+<text x="84" y="1252" class="t" text-anchor="start">470uF 10V</text>
+<text x="204" y="1252" class="t" text-anchor="start">1 -&gt; +5V | 2 -&gt; GND</text>
+<line x1="28" y1="1242" x2="500" y2="1242" class="line"/>
+<text x="32" y="1267" class="t" text-anchor="start">C7</text>
+<text x="84" y="1267" class="t" text-anchor="start">100nF</text>
+<text x="204" y="1267" class="t" text-anchor="start">1 -&gt; +3V3 | 2 -&gt; GND</text>
+<line x1="28" y1="1257" x2="500" y2="1257" class="line"/>
+<text x="32" y="1282" class="t" text-anchor="start">D1</text>
+<text x="84" y="1282" class="t" text-anchor="start">SS34</text>
+<text x="204" y="1282" class="t" text-anchor="start">1 -&gt; +12V | 2 -&gt; +12V_RAW</text>
+<line x1="28" y1="1272" x2="500" y2="1272" class="line"/>
+<text x="32" y="1297" class="t" text-anchor="start">D2</text>
+<text x="84" y="1297" class="t" text-anchor="start">1N5819 FAN</text>
+<text x="204" y="1297" class="t" text-anchor="start">1 -&gt; +12V | 2 -&gt; FAN_N</text>
+<line x1="28" y1="1287" x2="500" y2="1287" class="line"/>
+<text x="32" y="1312" class="t" text-anchor="start">D3</text>
+<text x="84" y="1312" class="t" text-anchor="start">1N5819 VENT</text>
+<text x="204" y="1312" class="t" text-anchor="start">1 -&gt; +12V | 2 -&gt; VENT_N</text>
+<line x1="28" y1="1302" x2="500" y2="1302" class="line"/>
+<text x="32" y="1327" class="t" text-anchor="start">D5</text>
+<text x="84" y="1327" class="t" text-anchor="start">1N4148 BUZ</text>
+<text x="204" y="1327" class="t" text-anchor="start">1 -&gt; +5V | 2 -&gt; BUZ_N</text>
+<line x1="28" y1="1317" x2="500" y2="1317" class="line"/>
+<text x="32" y="1342" class="t" text-anchor="start">F1</text>
+<text x="84" y="1342" class="t" text-anchor="start">3A PTC</text>
+<text x="204" y="1342" class="t" text-anchor="start">1 -&gt; +12V_IN | 2 -&gt; +12V_RAW</text>
+<line x1="28" y1="1332" x2="500" y2="1332" class="line"/>
+<text x="32" y="1357" class="t" text-anchor="start">LED1</text>
+<text x="84" y="1357" class="t" text-anchor="start">PWR</text>
+<text x="204" y="1357" class="t" text-anchor="start">1 -&gt; GND | 2 -&gt; LED_A</text>
+<line x1="28" y1="1347" x2="500" y2="1347" class="line"/>
+<text x="32" y="1372" class="t" text-anchor="start">Q1</text>
+<text x="84" y="1372" class="t" text-anchor="start">PN2222A SSR</text>
+<text x="204" y="1372" class="t" text-anchor="start">1 -&gt; GND | 2 -&gt; Q1_B | 3 -&gt; SSR_N</text>
+<line x1="28" y1="1362" x2="500" y2="1362" class="line"/>
+<text x="32" y="1387" class="t" text-anchor="start">Q2</text>
+<text x="84" y="1387" class="t" text-anchor="start">IRLZ44N FAN</text>
+<text x="204" y="1387" class="t" text-anchor="start">1 -&gt; Q2_G | 2 -&gt; FAN_N | 3 -&gt; GND</text>
+<line x1="28" y1="1377" x2="500" y2="1377" class="line"/>
+<text x="32" y="1402" class="t" text-anchor="start">Q3</text>
+<text x="84" y="1402" class="t" text-anchor="start">IRLZ44N VENT</text>
+<text x="204" y="1402" class="t" text-anchor="start">1 -&gt; Q3_G | 2 -&gt; VENT_N | 3 -&gt; GND</text>
+<line x1="28" y1="1392" x2="500" y2="1392" class="line"/>
+<text x="32" y="1417" class="t" text-anchor="start">Q4</text>
+<text x="84" y="1417" class="t" text-anchor="start">PN2222A BUZ</text>
+<text x="204" y="1417" class="t" text-anchor="start">1 -&gt; GND | 2 -&gt; Q4_B | 3 -&gt; BUZ_N</text>
+<line x1="28" y1="1407" x2="500" y2="1407" class="line"/>
+<text x="32" y="1432" class="t" text-anchor="start">R1</text>
+<text x="84" y="1432" class="t" text-anchor="start">1k</text>
+<text x="204" y="1432" class="t" text-anchor="start">1 -&gt; SSR_BASE | 2 -&gt; Q1_B</text>
+<line x1="28" y1="1422" x2="500" y2="1422" class="line"/>
+<text x="32" y="1447" class="t" text-anchor="start">R2</text>
+<text x="84" y="1447" class="t" text-anchor="start">10k</text>
+<text x="204" y="1447" class="t" text-anchor="start">1 -&gt; Q1_B | 2 -&gt; GND</text>
+<line x1="28" y1="1437" x2="500" y2="1437" class="line"/>
+<text x="32" y="1462" class="t" text-anchor="start">R3</text>
+<text x="84" y="1462" class="t" text-anchor="start">220R</text>
+<text x="204" y="1462" class="t" text-anchor="start">1 -&gt; FAN_GATE | 2 -&gt; Q2_G</text>
+<line x1="28" y1="1452" x2="500" y2="1452" class="line"/>
+<text x="32" y="1477" class="t" text-anchor="start">R4</text>
+<text x="84" y="1477" class="t" text-anchor="start">100k</text>
+<text x="204" y="1477" class="t" text-anchor="start">1 -&gt; Q2_G | 2 -&gt; GND</text>
+<line x1="28" y1="1467" x2="500" y2="1467" class="line"/>
+<rect x="520" y="1132" width="472" height="334" rx="2" class="box"/>
+<rect x="520" y="1132" width="472" height="17" fill="#245a8d"/>
+<text x="524" y="1144" class="th" text-anchor="start">ref</text>
+<text x="576" y="1144" class="th" text-anchor="start">value</text>
+<text x="696" y="1144" class="th" text-anchor="start">connections</text>
+<text x="524" y="1162" class="t" text-anchor="start">R5</text>
+<text x="576" y="1162" class="t" text-anchor="start">220R</text>
+<text x="696" y="1162" class="t" text-anchor="start">1 -&gt; VENT_GATE | 2 -&gt; Q3_G</text>
+<line x1="520" y1="1152" x2="992" y2="1152" class="line"/>
+<text x="524" y="1177" class="t" text-anchor="start">R6</text>
+<text x="576" y="1177" class="t" text-anchor="start">100k</text>
+<text x="696" y="1177" class="t" text-anchor="start">1 -&gt; Q3_G | 2 -&gt; GND</text>
+<line x1="520" y1="1167" x2="992" y2="1167" class="line"/>
+<text x="524" y="1192" class="t" text-anchor="start">R7</text>
+<text x="576" y="1192" class="t" text-anchor="start">1k</text>
+<text x="696" y="1192" class="t" text-anchor="start">1 -&gt; BUZ_GATE | 2 -&gt; Q4_B</text>
+<line x1="520" y1="1182" x2="992" y2="1182" class="line"/>
+<text x="524" y="1207" class="t" text-anchor="start">R8</text>
+<text x="576" y="1207" class="t" text-anchor="start">10k</text>
+<text x="696" y="1207" class="t" text-anchor="start">1 -&gt; Q4_B | 2 -&gt; GND</text>
+<line x1="520" y1="1197" x2="992" y2="1197" class="line"/>
+<text x="524" y="1222" class="t" text-anchor="start">R9</text>
+<text x="576" y="1222" class="t" text-anchor="start">4.7k</text>
+<text x="696" y="1222" class="t" text-anchor="start">1 -&gt; +3V3 | 2 -&gt; DS1</text>
+<line x1="520" y1="1212" x2="992" y2="1212" class="line"/>
+<text x="524" y="1237" class="t" text-anchor="start">R10</text>
+<text x="576" y="1237" class="t" text-anchor="start">4.7k</text>
+<text x="696" y="1237" class="t" text-anchor="start">1 -&gt; +3V3 | 2 -&gt; DS2</text>
+<line x1="520" y1="1227" x2="992" y2="1227" class="line"/>
+<text x="524" y="1252" class="t" text-anchor="start">R11</text>
+<text x="576" y="1252" class="t" text-anchor="start">4.7k</text>
+<text x="696" y="1252" class="t" text-anchor="start">1 -&gt; +3V3 | 2 -&gt; DS3</text>
+<line x1="520" y1="1242" x2="992" y2="1242" class="line"/>
+<text x="524" y="1267" class="t" text-anchor="start">R12</text>
+<text x="576" y="1267" class="t" text-anchor="start">4.7k</text>
+<text x="696" y="1267" class="t" text-anchor="start">1 -&gt; +3V3 | 2 -&gt; SDA</text>
+<line x1="520" y1="1257" x2="992" y2="1257" class="line"/>
+<text x="524" y="1282" class="t" text-anchor="start">R13</text>
+<text x="576" y="1282" class="t" text-anchor="start">4.7k</text>
+<text x="696" y="1282" class="t" text-anchor="start">1 -&gt; +3V3 | 2 -&gt; SCL</text>
+<line x1="520" y1="1272" x2="992" y2="1272" class="line"/>
+<text x="524" y="1297" class="t" text-anchor="start">R14</text>
+<text x="576" y="1297" class="t" text-anchor="start">10k</text>
+<text x="696" y="1297" class="t" text-anchor="start">1 -&gt; +3V3 | 2 -&gt; ENC_A</text>
+<line x1="520" y1="1287" x2="992" y2="1287" class="line"/>
+<text x="524" y="1312" class="t" text-anchor="start">R15</text>
+<text x="576" y="1312" class="t" text-anchor="start">10k</text>
+<text x="696" y="1312" class="t" text-anchor="start">1 -&gt; +3V3 | 2 -&gt; ENC_B</text>
+<line x1="520" y1="1302" x2="992" y2="1302" class="line"/>
+<text x="524" y="1327" class="t" text-anchor="start">R16</text>
+<text x="576" y="1327" class="t" text-anchor="start">10k</text>
+<text x="696" y="1327" class="t" text-anchor="start">1 -&gt; +3V3 | 2 -&gt; ENC_SW</text>
+<line x1="520" y1="1317" x2="992" y2="1317" class="line"/>
+<text x="524" y="1342" class="t" text-anchor="start">R17</text>
+<text x="576" y="1342" class="t" text-anchor="start">10k</text>
+<text x="696" y="1342" class="t" text-anchor="start">1 -&gt; +3V3 | 2 -&gt; DOOR</text>
+<line x1="520" y1="1332" x2="992" y2="1332" class="line"/>
+<text x="524" y="1357" class="t" text-anchor="start">R18</text>
+<text x="576" y="1357" class="t" text-anchor="start">1k</text>
+<text x="696" y="1357" class="t" text-anchor="start">1 -&gt; +5V | 2 -&gt; LED_A</text>
+<line x1="520" y1="1347" x2="992" y2="1347" class="line"/>
+<text x="524" y="1372" class="t" text-anchor="start">TVS1</text>
+<text x="576" y="1372" class="t" text-anchor="start">P6KE16A</text>
+<text x="696" y="1372" class="t" text-anchor="start">1 -&gt; +12V | 2 -&gt; GND</text>
+<line x1="520" y1="1362" x2="992" y2="1362" class="line"/>
+<text x="524" y="1387" class="t" text-anchor="start">TP1</text>
+<text x="576" y="1387" class="t" text-anchor="start">+12V</text>
+<text x="696" y="1387" class="t" text-anchor="start">1 -&gt; +12V</text>
+<line x1="520" y1="1377" x2="992" y2="1377" class="line"/>
+<text x="524" y="1402" class="t" text-anchor="start">TP2</text>
+<text x="576" y="1402" class="t" text-anchor="start">+5V</text>
+<text x="696" y="1402" class="t" text-anchor="start">1 -&gt; +5V</text>
+<line x1="520" y1="1392" x2="992" y2="1392" class="line"/>
+<text x="524" y="1417" class="t" text-anchor="start">TP3</text>
+<text x="576" y="1417" class="t" text-anchor="start">+3V3</text>
+<text x="696" y="1417" class="t" text-anchor="start">1 -&gt; +3V3</text>
+<line x1="520" y1="1407" x2="992" y2="1407" class="line"/>
+<text x="524" y="1432" class="t" text-anchor="start">TP4</text>
+<text x="576" y="1432" class="t" text-anchor="start">GND</text>
+<text x="696" y="1432" class="t" text-anchor="start">1 -&gt; GND</text>
+<line x1="520" y1="1422" x2="992" y2="1422" class="line"/>
+<text x="524" y="1447" class="t" text-anchor="start">TP5</text>
+<text x="576" y="1447" class="t" text-anchor="start">SSR_N</text>
+<text x="696" y="1447" class="t" text-anchor="start">1 -&gt; SSR_N</text>
+<line x1="520" y1="1437" x2="992" y2="1437" class="line"/>
+<text x="524" y="1462" class="t" text-anchor="start">U2</text>
+<text x="576" y="1462" class="t" text-anchor="start">MP1584 5V</text>
+<text x="696" y="1462" class="t" text-anchor="start">1 -&gt; +12V | 2 -&gt; GND | 3 -&gt; +5V | 4 -&gt; GND</text>
+<line x1="520" y1="1452" x2="992" y2="1452" class="line"/>
+<text x="28" y="1540" class="tb" text-anchor="start">6) NOTES</text>
+<text x="28" y="1562" class="small" text-anchor="start">This board is SELV only (12 V / 5 V / 3.3 V). The 220 V section - IEC inlet, 3.15 A fuse, SSR, bimetal 70 C,</text>
+<text x="28" y="1580" class="small" text-anchor="start">thermal fuse 77 C and the 300 W PTC heater - must stay in the separate earthed metal box.</text>
+<text x="28" y="1598" class="small" text-anchor="start">Use a 30 mA RCD, a 3.15 A slow-blow mains fuse, and a solid protective earth. Never leave the oven unattended.</text>
+<text x="28" y="1616" class="small" text-anchor="start">DS18B20: three separate 1-Wire buses (GPIO4 chamber, GPIO32 limit, GPIO33 ambient). 4.7k pull-up to +3V3 on each.</text>
+<text x="28" y="1634" class="small" text-anchor="start">SHT31 / OLED / spare I2C share GPIO21 (SDA) and GPIO22 (SCL) with 4.7k pull-ups. I2C address SHT31 = 0x44, OLED = 0x3C.</text>
+<text x="28" y="1652" class="small" text-anchor="start">Encoder: A/B/switch on GPIO17/18/19 with 10k pull-ups; common pin to GND. Servo on GPIO13 (50 Hz, 0.5-2.4 ms).</text>
+<text x="28" y="1670" class="small" text-anchor="start">Door switch on GPIO34 (input only): external 10k pull-up to +3V3, switch closes to GND -&gt; LOW = closed.</text>
+<text x="28" y="1688" class="small" text-anchor="start">JST-XH pin 1 is the square pad on the PCB. Crimp the supplied JST-XH leads to match this table; do not force a</text>
+<text x="28" y="1706" class="small" text-anchor="start">pre-made Dupont connector into the board.  The ESP32 module plugs into the two 15-pin sockets, USB at the bottom.</text>
+<text x="28" y="1724" class="small" text-anchor="start">Net names in this diagram are identical to netlist.csv and to the firmware config.h.</text>
+<text x="1172" y="1742" class="small" text-anchor="end">CureBox 100 - schematic generated from the PCB net table</text>
+</svg>
